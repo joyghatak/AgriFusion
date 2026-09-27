@@ -1,0 +1,676 @@
+dataset,raw_label,n
+A,Apple__black_rot,621
+A,Apple__healthy,1649
+A,Apple__rust,357
+A,Apple__scab,700
+A,Cassava__bacterial_blight,486
+A,Cassava__brown_streak_disease,558
+A,Cassava__green_mottle,471
+A,Cassava__healthy,677
+A,Cassava__mosaic_disease,444
+A,Cherry__healthy,906
+A,Cherry__powdery_mildew,1052
+A,Chili__healthy,100
+A,Chili__leaf curl,100
+A,Chili__leaf spot,100
+A,Chili__whitefly,100
+A,Chili__yellowish,100
+A,Coffee__cercospora_leaf_spot,55
+A,Coffee__healthy,439
+A,Coffee__red_spider_mite,167
+A,Coffee__rust,442
+A,Corn__common_rust,1308
+A,Corn__gray_leaf_spot,1094
+A,Corn__healthy,1162
+A,Corn__northern_leaf_blight,1223
+A,Cucumber__diseased,350
+A,Cucumber__healthy,341
+A,Gauva__diseased,142
+A,Gauva__healthy,277
+A,Grape__black_measles,1383
+A,Grape__black_rot,11390
+A,Grape__healthy,470
+A,Grape__leaf_blight_(isariopsis_leaf_spot),889
+A,Jamun__diseased,345
+A,Jamun__healthy,279
+A,Lemon__diseased,77
+A,Lemon__healthy,159
+A,Mango__diseased,265
+A,Mango__healthy,170
+A,Peach__bacterial_spot,2297
+A,Peach__healthy,363
+A,Pepper_bell__bacterial_spot,1067
+A,Pepper_bell__healthy,1539
+A,Pomegranate__diseased,272
+A,Pomegranate__healthy,287
+A,Potato__early_blight,1096
+A,Potato__healthy,152
+A,Potato__late_blight,1093
+A,Rice__brown_spot,653
+A,Rice__healthy,1488
+A,Rice__hispa,565
+A,Rice__leaf_blast,981
+A,Rice__neck_blast,1000
+A,Soybean__bacterial_blight,56
+A,Soybean__caterpillar,3309
+A,Soybean__diabrotica_speciosa,2205
+A,Soybean__downy_mildew,51
+A,Soybean__healthy,5998
+A,Soybean__mosaic_virus,22
+A,Soybean__powdery_mildew,77
+A,Soybean__rust,65
+A,Soybean__southern_blight,62
+A,Strawberry___leaf_scorch,1109
+A,Strawberry__healthy,456
+A,Sugarcane__bacterial_blight,100
+A,Sugarcane__healthy,180
+A,Sugarcane__red_rot,174
+A,Sugarcane__red_stripe,53
+A,Sugarcane__rust,93
+A,Tea__algal_leaf,339
+A,Tea__anthracnose,300
+A,Tea__bird_eye_spot,300
+A,Tea__brown_blight,339
+A,Tea__healthy,222
+A,Tea__red_leaf_spot,429
+A,Tomato__bacterial_spot,2136
+A,Tomato__early_blight,1009
+A,Tomato__healthy,1598
+A,Tomato__late_blight,1919
+A,Tomato__leaf_mold,957
+A,Tomato__mosaic_virus,382
+A,Tomato__septoria_leaf_spot,1782
+A,Tomato__spider_mites_(two_spotted_spider_mite),1676
+A,Tomato__target_spot,1404
+A,Tomato__yellow_leaf_curl_virus,3214
+A,Wheat__brown_rust,915
+A,Wheat__healthy,1225
+A,Wheat__septoria,97
+A,Wheat__yellow_rust,1132
+B,Cherry,32
+B,Coffee-plant,29
+B,Cucumber,31
+B,Fox_nut(Makhana),23
+B,Lemon,28
+B,Olive-tree,30
+B,Pearl_millet(bajra),39
+B,Tobacco-plant,33
+B,almond,21
+B,banana,31
+B,cardamom,22
+B,chilli,23
+B,clove,30
+B,coconut,25
+B,cotton,32
+B,gram,25
+B,jowar,30
+B,jute,23
+B,maize,31
+B,mustard-oil,28
+B,papaya,23
+B,pineapple,25
+B,rice,29
+B,soyabean,30
+B,sugarcane,25
+B,sunflower,24
+B,tea,23
+B,tomato,26
+B,vigna-radiati(Mung),27
+B,wheat,31
+C,Aji pepper plant,299
+C,Almonds plant,274
+C,Amaranth plant,290
+C,Apples plant,264
+C,Artichoke plant,289
+C,Avocados plant,280
+C,Açaí plant,276
+C,BGR_224x224___Aji pepper plant,447
+C,BGR_224x224___Almonds plant,399
+C,BGR_224x224___Amaranth plant,415
+C,BGR_224x224___Apples plant,372
+C,BGR_224x224___Artichoke plant,420
+C,BGR_224x224___Avocados plant,404
+C,BGR_224x224___Bananas plant,410
+C,BGR_224x224___Barley plant,389
+C,BGR_224x224___Beets plant,397
+C,BGR_224x224___Black pepper plant,355
+C,BGR_224x224___Blueberries plant,413
+C,BGR_224x224___Bok choy plant,405
+C,BGR_224x224___Brazil nuts plant,387
+C,BGR_224x224___Broccoli plant,395
+C,BGR_224x224___Brussels sprout plant,429
+C,BGR_224x224___Buckwheat plant,409
+C,BGR_224x224___Cabbages and other brassicas plant,333
+C,BGR_224x224___Camucamu plant,45
+C,BGR_224x224___Carrots and turnips plant,617
+C,BGR_224x224___Cashew nuts plant,404
+C,BGR_224x224___Cassava plant,173
+C,BGR_224x224___Cauliflower plant,281
+C,BGR_224x224___Celery plant,268
+C,BGR_224x224___Cherimoya plant,256
+C,BGR_224x224___Cherry plant,277
+C,BGR_224x224___Chestnuts plant,338
+C,BGR_224x224___Chickpeas plant,288
+C,BGR_224x224___Chili peppers and green peppers plant,294
+C,BGR_224x224___Cinnamon plant,404
+C,BGR_224x224___Cloves plant,361
+C,BGR_224x224___Cocoa beans plant,304
+C,BGR_224x224___Coconuts plant,305
+C,BGR_224x224___Coffee (green) plant,321
+C,BGR_224x224___Collards plant,256
+C,BGR_224x224___Cotton lint plant,259
+C,BGR_224x224___Cranberries plant,271
+C,BGR_224x224___Cucumbers and gherkins plant,293
+C,BGR_224x224___Dates plant,287
+C,BGR_224x224___Dry beans plant,282
+C,BGR_224x224___Dry peas plant,287
+C,BGR_224x224___Durian plant,214
+C,BGR_224x224___Eggplants (Aubergines) plant,273
+C,BGR_224x224___Endive plant,234
+C,BGR_224x224___Fava bean plant,292
+C,BGR_224x224___Figs plant,270
+C,BGR_224x224___Flax fiber and tow plant,267
+C,BGR_224x224___Flaxseed (Linseed) plant,310
+C,BGR_224x224___Fonio plant,191
+C,BGR_224x224___Garlic plant,277
+C,BGR_224x224___Ginger plant,275
+C,BGR_224x224___Gooseberries plant,289
+C,BGR_224x224___Grapes plant,261
+C,BGR_224x224___Groundnuts (Peanuts) plant,220
+C,BGR_224x224___Guarana plant,215
+C,BGR_224x224___Guavas plant,277
+C,BGR_224x224___Habanero pepper plant,262
+C,BGR_224x224___Hazelnuts plant,301
+C,BGR_224x224___Hemp plant,272
+C,BGR_224x224___Hen eggs (shell weight) plant,220
+C,BGR_224x224___Horseradish plant,285
+C,BGR_224x224___Jackfruit plant,343
+C,BGR_224x224___Jute plant,252
+C,BGR_224x224___Kale plant,282
+C,BGR_224x224___Kohlrabi plant,297
+C,BGR_224x224___Leeks plant,254
+C,BGR_224x224___Lemons and limes plant,275
+C,BGR_224x224___Lentils plant,322
+C,BGR_224x224___Lettuce and chicory plant,284
+C,BGR_224x224___Lima bean plant,203
+C,BGR_224x224___Longan plant,268
+C,BGR_224x224___Lupins plant,311
+C,BGR_224x224___Lychee plant,249
+C,BGR_224x224___Maize (Corn) plant,303
+C,"BGR_224x224___Mandarins, clementines, satsumas plant",267
+C,"BGR_224x224___Mangoes, mangosteens, guavas plant",258
+C,BGR_224x224___Maracuja(Passionfruit) plant,319
+C,BGR_224x224___Millet plant,255
+C,BGR_224x224___Mint plant,281
+C,BGR_224x224___Mung bean plant,220
+C,BGR_224x224___Mustard greens plant,298
+C,BGR_224x224___Mustard seeds plant,307
+C,BGR_224x224___Navy bean plant,219
+C,BGR_224x224___Oats plant,292
+C,BGR_224x224___Oil palm fruit plant,256
+C,BGR_224x224___Okra plant,209
+C,BGR_224x224___Olives plant,341
+C,BGR_224x224___Onions (dry) plant,314
+C,BGR_224x224___Oranges plant,304
+C,BGR_224x224___Oregano plant,266
+C,BGR_224x224___Papayas plant,265
+C,BGR_224x224___Parsley plant,300
+C,BGR_224x224___Peaches and nectarines plant,293
+C,BGR_224x224___Peas (Green) plant,293
+C,BGR_224x224___Persimmons plant,298
+C,BGR_224x224___Pine nuts plant,273
+C,BGR_224x224___Pineapples plant,273
+C,BGR_224x224___Pinto bean plant,202
+C,BGR_224x224___Pistachios plant,241
+C,BGR_224x224___Plantains plant,275
+C,BGR_224x224___Pomegranates plant,297
+C,BGR_224x224___Potatoes plant,263
+C,"BGR_224x224___Pumpkins, squash and gourds plant",345
+C,BGR_224x224___Quinoa plant,260
+C,BGR_224x224___Radishes and similar roots plant,253
+C,BGR_224x224___Rambutan plant,256
+C,BGR_224x224___Rapeseed (Canola) plant,314
+C,BGR_224x224___Raspberries plant,253
+C,BGR_224x224___Rice (Paddy) plant,268
+C,BGR_224x224___Rosemary plant,251
+C,BGR_224x224___Rubber (natural) plant,288
+C,BGR_224x224___Rye plant,282
+C,BGR_224x224___Saffron plant,276
+C,BGR_224x224___Sage plant,262
+C,BGR_224x224___Scallions plant,306
+C,BGR_224x224___Sorghum plant,249
+C,BGR_224x224___Soursop plant,273
+C,BGR_224x224___Soybeans plant,269
+C,BGR_224x224___Spinach plant,298
+C,BGR_224x224___Starfruit plant,301
+C,BGR_224x224___Strawberries plant,289
+C,BGR_224x224___Sugar beet plant,262
+C,BGR_224x224___Sugar cane plant,283
+C,BGR_224x224___Sunflower seeds plant,292
+C,BGR_224x224___Sweet potatoes plant,239
+C,BGR_224x224___Swiss chard plant,318
+C,BGR_224x224___Tamarind plant,285
+C,BGR_224x224___Taro (cocoyam) plant,248
+C,BGR_224x224___Tea plant,299
+C,BGR_224x224___Teff plant,250
+C,BGR_224x224___Thyme plant,281
+C,BGR_224x224___Tomatoes plant,265
+C,BGR_224x224___Triticale plant,258
+C,BGR_224x224___Turmeric plant,272
+C,BGR_224x224___Turnip greens plant,272
+C,BGR_224x224___Vanilla beans plant,267
+C,BGR_224x224___Walnuts plant,287
+C,BGR_224x224___Watermelons plant,266
+C,BGR_224x224___Wheat plant,292
+C,BGR_224x224___Yams plant,282
+C,Bananas plant,284
+C,Barley plant,270
+C,Beets plant,278
+C,Black pepper plant,249
+C,Blueberries plant,297
+C,Bok choy plant,276
+C,Brazil nuts plant,272
+C,Broccoli plant,277
+C,Brussels sprout plant,297
+C,Buckwheat plant,284
+C,Cabbages and other brassicas plant,230
+C,Camucamu plant,45
+C,Carrots and turnips plant,287
+C,Cashew nuts plant,321
+C,Cassava plant,295
+C,Cauliflower plant,282
+C,Celery plant,268
+C,Cherimoya plant,257
+C,Cherry plant,278
+C,Chestnuts plant,340
+C,Chickpeas plant,291
+C,Chili peppers and green peppers plant,294
+C,Cinnamon plant,278
+C,Cloves plant,256
+C,Cocoa beans plant,305
+C,Coconuts plant,306
+C,Coffee (green) plant,322
+C,Collards plant,257
+C,Cotton lint plant,262
+C,Cranberries plant,271
+C,Cucumbers and gherkins plant,296
+C,Dates plant,292
+C,Dry beans plant,282
+C,Dry peas plant,287
+C,Durian plant,218
+C,Eggplants (Aubergines) plant,276
+C,Endive plant,235
+C,Fava bean plant,292
+C,Figs plant,270
+C,Flax fiber and tow plant,268
+C,Flaxseed (Linseed) plant,313
+C,Fonio plant,197
+C,GRAY_224x224___Aji pepper plant,447
+C,GRAY_224x224___Almonds plant,399
+C,GRAY_224x224___Amaranth plant,415
+C,GRAY_224x224___Apples plant,372
+C,GRAY_224x224___Artichoke plant,420
+C,GRAY_224x224___Avocados plant,404
+C,GRAY_224x224___Bananas plant,410
+C,GRAY_224x224___Barley plant,389
+C,GRAY_224x224___Beets plant,397
+C,GRAY_224x224___Black pepper plant,355
+C,GRAY_224x224___Blueberries plant,413
+C,GRAY_224x224___Bok choy plant,405
+C,GRAY_224x224___Brazil nuts plant,387
+C,GRAY_224x224___Broccoli plant,395
+C,GRAY_224x224___Brussels sprout plant,429
+C,GRAY_224x224___Buckwheat plant,409
+C,GRAY_224x224___Cabbages and other brassicas plant,333
+C,GRAY_224x224___Camucamu plant,45
+C,GRAY_224x224___Carrots and turnips plant,617
+C,GRAY_224x224___Cashew nuts plant,404
+C,GRAY_224x224___Cassava plant,173
+C,GRAY_224x224___Cauliflower plant,281
+C,GRAY_224x224___Celery plant,268
+C,GRAY_224x224___Cherimoya plant,256
+C,GRAY_224x224___Cherry plant,277
+C,GRAY_224x224___Chestnuts plant,338
+C,GRAY_224x224___Chickpeas plant,288
+C,GRAY_224x224___Chili peppers and green peppers plant,294
+C,GRAY_224x224___Cinnamon plant,404
+C,GRAY_224x224___Cloves plant,361
+C,GRAY_224x224___Cocoa beans plant,304
+C,GRAY_224x224___Coconuts plant,305
+C,GRAY_224x224___Coffee (green) plant,321
+C,GRAY_224x224___Collards plant,256
+C,GRAY_224x224___Cotton lint plant,259
+C,GRAY_224x224___Cranberries plant,271
+C,GRAY_224x224___Cucumbers and gherkins plant,293
+C,GRAY_224x224___Dates plant,287
+C,GRAY_224x224___Dry beans plant,282
+C,GRAY_224x224___Dry peas plant,287
+C,GRAY_224x224___Durian plant,214
+C,GRAY_224x224___Eggplants (Aubergines) plant,273
+C,GRAY_224x224___Endive plant,234
+C,GRAY_224x224___Fava bean plant,292
+C,GRAY_224x224___Figs plant,270
+C,GRAY_224x224___Flax fiber and tow plant,267
+C,GRAY_224x224___Flaxseed (Linseed) plant,310
+C,GRAY_224x224___Fonio plant,191
+C,GRAY_224x224___Garlic plant,277
+C,GRAY_224x224___Ginger plant,275
+C,GRAY_224x224___Gooseberries plant,289
+C,GRAY_224x224___Grapes plant,261
+C,GRAY_224x224___Groundnuts (Peanuts) plant,220
+C,GRAY_224x224___Guarana plant,215
+C,GRAY_224x224___Guavas plant,277
+C,GRAY_224x224___Habanero pepper plant,262
+C,GRAY_224x224___Hazelnuts plant,301
+C,GRAY_224x224___Hemp plant,272
+C,GRAY_224x224___Hen eggs (shell weight) plant,220
+C,GRAY_224x224___Horseradish plant,285
+C,GRAY_224x224___Jackfruit plant,343
+C,GRAY_224x224___Jute plant,252
+C,GRAY_224x224___Kale plant,282
+C,GRAY_224x224___Kohlrabi plant,297
+C,GRAY_224x224___Leeks plant,254
+C,GRAY_224x224___Lemons and limes plant,275
+C,GRAY_224x224___Lentils plant,322
+C,GRAY_224x224___Lettuce and chicory plant,284
+C,GRAY_224x224___Lima bean plant,203
+C,GRAY_224x224___Longan plant,268
+C,GRAY_224x224___Lupins plant,311
+C,GRAY_224x224___Lychee plant,249
+C,GRAY_224x224___Maize (Corn) plant,303
+C,"GRAY_224x224___Mandarins, clementines, satsumas plant",267
+C,"GRAY_224x224___Mangoes, mangosteens, guavas plant",258
+C,GRAY_224x224___Maracuja(Passionfruit) plant,319
+C,GRAY_224x224___Millet plant,255
+C,GRAY_224x224___Mint plant,281
+C,GRAY_224x224___Mung bean plant,220
+C,GRAY_224x224___Mustard greens plant,298
+C,GRAY_224x224___Mustard seeds plant,307
+C,GRAY_224x224___Navy bean plant,219
+C,GRAY_224x224___Oats plant,292
+C,GRAY_224x224___Oil palm fruit plant,256
+C,GRAY_224x224___Okra plant,209
+C,GRAY_224x224___Olives plant,341
+C,GRAY_224x224___Onions (dry) plant,314
+C,GRAY_224x224___Oranges plant,304
+C,GRAY_224x224___Oregano plant,266
+C,GRAY_224x224___Papayas plant,265
+C,GRAY_224x224___Parsley plant,300
+C,GRAY_224x224___Peaches and nectarines plant,293
+C,GRAY_224x224___Peas (Green) plant,293
+C,GRAY_224x224___Persimmons plant,298
+C,GRAY_224x224___Pine nuts plant,273
+C,GRAY_224x224___Pineapples plant,273
+C,GRAY_224x224___Pinto bean plant,202
+C,GRAY_224x224___Pistachios plant,241
+C,GRAY_224x224___Plantains plant,275
+C,GRAY_224x224___Pomegranates plant,297
+C,GRAY_224x224___Potatoes plant,263
+C,"GRAY_224x224___Pumpkins, squash and gourds plant",345
+C,GRAY_224x224___Quinoa plant,260
+C,GRAY_224x224___Radishes and similar roots plant,253
+C,GRAY_224x224___Rambutan plant,256
+C,GRAY_224x224___Rapeseed (Canola) plant,314
+C,GRAY_224x224___Raspberries plant,253
+C,GRAY_224x224___Rice (Paddy) plant,268
+C,GRAY_224x224___Rosemary plant,251
+C,GRAY_224x224___Rubber (natural) plant,288
+C,GRAY_224x224___Rye plant,282
+C,GRAY_224x224___Saffron plant,276
+C,GRAY_224x224___Sage plant,262
+C,GRAY_224x224___Scallions plant,306
+C,GRAY_224x224___Sorghum plant,249
+C,GRAY_224x224___Soursop plant,273
+C,GRAY_224x224___Soybeans plant,269
+C,GRAY_224x224___Spinach plant,298
+C,GRAY_224x224___Starfruit plant,301
+C,GRAY_224x224___Strawberries plant,289
+C,GRAY_224x224___Sugar beet plant,262
+C,GRAY_224x224___Sugar cane plant,283
+C,GRAY_224x224___Sunflower seeds plant,292
+C,GRAY_224x224___Sweet potatoes plant,239
+C,GRAY_224x224___Swiss chard plant,318
+C,GRAY_224x224___Tamarind plant,285
+C,GRAY_224x224___Taro (cocoyam) plant,248
+C,GRAY_224x224___Tea plant,299
+C,GRAY_224x224___Teff plant,250
+C,GRAY_224x224___Thyme plant,281
+C,GRAY_224x224___Tomatoes plant,265
+C,GRAY_224x224___Triticale plant,258
+C,GRAY_224x224___Turmeric plant,272
+C,GRAY_224x224___Turnip greens plant,272
+C,GRAY_224x224___Vanilla beans plant,267
+C,GRAY_224x224___Walnuts plant,287
+C,GRAY_224x224___Watermelons plant,266
+C,GRAY_224x224___Wheat plant,292
+C,GRAY_224x224___Yams plant,282
+C,Garlic plant,278
+C,Ginger plant,276
+C,Gooseberries plant,290
+C,Grapes plant,261
+C,Groundnuts (Peanuts) plant,220
+C,Guarana plant,223
+C,Guavas plant,279
+C,Habanero pepper plant,264
+C,Hazelnuts plant,301
+C,Hemp plant,274
+C,Hen eggs (shell weight) plant,220
+C,Horseradish plant,286
+C,Jackfruit plant,345
+C,Jute plant,252
+C,Kale plant,283
+C,Kohlrabi plant,297
+C,Leeks plant,255
+C,Lemons and limes plant,276
+C,Lentils plant,323
+C,Lettuce and chicory plant,284
+C,Lima bean plant,204
+C,Longan plant,268
+C,Lupins plant,312
+C,Lychee plant,249
+C,Maize (Corn) plant,304
+C,"Mandarins, clementines, satsumas plant",269
+C,"Mangoes, mangosteens, guavas plant",259
+C,Maracuja(Passionfruit) plant,320
+C,Millet plant,256
+C,Mint plant,282
+C,Mung bean plant,222
+C,Mustard greens plant,299
+C,Mustard seeds plant,308
+C,Navy bean plant,220
+C,Oats plant,293
+C,Oil palm fruit plant,257
+C,Okra plant,209
+C,Olives plant,342
+C,Onions (dry) plant,315
+C,Oranges plant,306
+C,Oregano plant,266
+C,Papayas plant,267
+C,Parsley plant,301
+C,Peaches and nectarines plant,293
+C,Peas (Green) plant,296
+C,Persimmons plant,298
+C,Pine nuts plant,273
+C,Pineapples plant,273
+C,Pinto bean plant,202
+C,Pistachios plant,241
+C,Plantains plant,276
+C,Pomegranates plant,298
+C,Potatoes plant,263
+C,"Pumpkins, squash and gourds plant",346
+C,Quinoa plant,260
+C,RGB_224x224___Aji pepper plant,447
+C,RGB_224x224___Almonds plant,399
+C,RGB_224x224___Amaranth plant,415
+C,RGB_224x224___Apples plant,372
+C,RGB_224x224___Artichoke plant,420
+C,RGB_224x224___Avocados plant,404
+C,RGB_224x224___Bananas plant,410
+C,RGB_224x224___Barley plant,389
+C,RGB_224x224___Beets plant,397
+C,RGB_224x224___Black pepper plant,355
+C,RGB_224x224___Blueberries plant,413
+C,RGB_224x224___Bok choy plant,405
+C,RGB_224x224___Brazil nuts plant,387
+C,RGB_224x224___Broccoli plant,395
+C,RGB_224x224___Brussels sprout plant,429
+C,RGB_224x224___Buckwheat plant,409
+C,RGB_224x224___Cabbages and other brassicas plant,333
+C,RGB_224x224___Camucamu plant,45
+C,RGB_224x224___Carrots and turnips plant,617
+C,RGB_224x224___Cashew nuts plant,404
+C,RGB_224x224___Cassava plant,173
+C,RGB_224x224___Cauliflower plant,281
+C,RGB_224x224___Celery plant,268
+C,RGB_224x224___Cherimoya plant,256
+C,RGB_224x224___Cherry plant,277
+C,RGB_224x224___Chestnuts plant,338
+C,RGB_224x224___Chickpeas plant,288
+C,RGB_224x224___Chili peppers and green peppers plant,294
+C,RGB_224x224___Cinnamon plant,404
+C,RGB_224x224___Cloves plant,361
+C,RGB_224x224___Cocoa beans plant,304
+C,RGB_224x224___Coconuts plant,305
+C,RGB_224x224___Coffee (green) plant,321
+C,RGB_224x224___Collards plant,256
+C,RGB_224x224___Cotton lint plant,259
+C,RGB_224x224___Cranberries plant,271
+C,RGB_224x224___Cucumbers and gherkins plant,293
+C,RGB_224x224___Dates plant,287
+C,RGB_224x224___Dry beans plant,282
+C,RGB_224x224___Dry peas plant,287
+C,RGB_224x224___Durian plant,214
+C,RGB_224x224___Eggplants (Aubergines) plant,273
+C,RGB_224x224___Endive plant,234
+C,RGB_224x224___Fava bean plant,292
+C,RGB_224x224___Figs plant,270
+C,RGB_224x224___Flax fiber and tow plant,267
+C,RGB_224x224___Flaxseed (Linseed) plant,310
+C,RGB_224x224___Fonio plant,191
+C,RGB_224x224___Garlic plant,277
+C,RGB_224x224___Ginger plant,275
+C,RGB_224x224___Gooseberries plant,289
+C,RGB_224x224___Grapes plant,261
+C,RGB_224x224___Groundnuts (Peanuts) plant,220
+C,RGB_224x224___Guarana plant,215
+C,RGB_224x224___Guavas plant,277
+C,RGB_224x224___Habanero pepper plant,262
+C,RGB_224x224___Hazelnuts plant,301
+C,RGB_224x224___Hemp plant,272
+C,RGB_224x224___Hen eggs (shell weight) plant,220
+C,RGB_224x224___Horseradish plant,285
+C,RGB_224x224___Jackfruit plant,343
+C,RGB_224x224___Jute plant,252
+C,RGB_224x224___Kale plant,282
+C,RGB_224x224___Kohlrabi plant,297
+C,RGB_224x224___Leeks plant,254
+C,RGB_224x224___Lemons and limes plant,275
+C,RGB_224x224___Lentils plant,322
+C,RGB_224x224___Lettuce and chicory plant,284
+C,RGB_224x224___Lima bean plant,203
+C,RGB_224x224___Longan plant,268
+C,RGB_224x224___Lupins plant,311
+C,RGB_224x224___Lychee plant,249
+C,RGB_224x224___Maize (Corn) plant,303
+C,"RGB_224x224___Mandarins, clementines, satsumas plant",267
+C,"RGB_224x224___Mangoes, mangosteens, guavas plant",258
+C,RGB_224x224___Maracuja(Passionfruit) plant,319
+C,RGB_224x224___Millet plant,255
+C,RGB_224x224___Mint plant,281
+C,RGB_224x224___Mung bean plant,220
+C,RGB_224x224___Mustard greens plant,298
+C,RGB_224x224___Mustard seeds plant,307
+C,RGB_224x224___Navy bean plant,219
+C,RGB_224x224___Oats plant,292
+C,RGB_224x224___Oil palm fruit plant,256
+C,RGB_224x224___Okra plant,209
+C,RGB_224x224___Olives plant,341
+C,RGB_224x224___Onions (dry) plant,314
+C,RGB_224x224___Oranges plant,304
+C,RGB_224x224___Oregano plant,266
+C,RGB_224x224___Papayas plant,265
+C,RGB_224x224___Parsley plant,300
+C,RGB_224x224___Peaches and nectarines plant,293
+C,RGB_224x224___Peas (Green) plant,293
+C,RGB_224x224___Persimmons plant,298
+C,RGB_224x224___Pine nuts plant,273
+C,RGB_224x224___Pineapples plant,273
+C,RGB_224x224___Pinto bean plant,202
+C,RGB_224x224___Pistachios plant,241
+C,RGB_224x224___Plantains plant,275
+C,RGB_224x224___Pomegranates plant,297
+C,RGB_224x224___Potatoes plant,263
+C,"RGB_224x224___Pumpkins, squash and gourds plant",345
+C,RGB_224x224___Quinoa plant,260
+C,RGB_224x224___Radishes and similar roots plant,253
+C,RGB_224x224___Rambutan plant,256
+C,RGB_224x224___Rapeseed (Canola) plant,314
+C,RGB_224x224___Raspberries plant,253
+C,RGB_224x224___Rice (Paddy) plant,268
+C,RGB_224x224___Rosemary plant,251
+C,RGB_224x224___Rubber (natural) plant,288
+C,RGB_224x224___Rye plant,282
+C,RGB_224x224___Saffron plant,276
+C,RGB_224x224___Sage plant,262
+C,RGB_224x224___Scallions plant,306
+C,RGB_224x224___Sorghum plant,249
+C,RGB_224x224___Soursop plant,273
+C,RGB_224x224___Soybeans plant,269
+C,RGB_224x224___Spinach plant,298
+C,RGB_224x224___Starfruit plant,301
+C,RGB_224x224___Strawberries plant,289
+C,RGB_224x224___Sugar beet plant,262
+C,RGB_224x224___Sugar cane plant,283
+C,RGB_224x224___Sunflower seeds plant,292
+C,RGB_224x224___Sweet potatoes plant,239
+C,RGB_224x224___Swiss chard plant,318
+C,RGB_224x224___Tamarind plant,285
+C,RGB_224x224___Taro (cocoyam) plant,248
+C,RGB_224x224___Tea plant,299
+C,RGB_224x224___Teff plant,250
+C,RGB_224x224___Thyme plant,281
+C,RGB_224x224___Tomatoes plant,265
+C,RGB_224x224___Triticale plant,258
+C,RGB_224x224___Turmeric plant,272
+C,RGB_224x224___Turnip greens plant,272
+C,RGB_224x224___Vanilla beans plant,267
+C,RGB_224x224___Walnuts plant,287
+C,RGB_224x224___Watermelons plant,266
+C,RGB_224x224___Wheat plant,292
+C,RGB_224x224___Yams plant,282
+C,Radishes and similar roots plant,255
+C,Rambutan plant,259
+C,Rapeseed (Canola) plant,315
+C,Raspberries plant,253
+C,Rice (Paddy) plant,268
+C,Rosemary plant,251
+C,Rubber (natural) plant,288
+C,Rye plant,283
+C,Saffron plant,278
+C,Sage plant,262
+C,Scallions plant,308
+C,Sorghum plant,250
+C,Soursop plant,274
+C,Soybeans plant,270
+C,Spinach plant,298
+C,Starfruit plant,302
+C,Strawberries plant,290
+C,Sugar beet plant,262
+C,Sugar cane plant,283
+C,Sunflower seeds plant,294
+C,Sweet potatoes plant,239
+C,Swiss chard plant,319
+C,Tamarind plant,285
+C,Taro (cocoyam) plant,250
+C,Tea plant,299
+C,Teff plant,251
+C,Thyme plant,282
+C,Tomatoes plant,267
+C,Triticale plant,260
+C,Turmeric plant,274
+C,Turnip greens plant,272
+C,Vanilla beans plant,267
+C,Walnuts plant,288
+C,Watermelons plant,268
+C,Wheat plant,292
+C,Yams plant,284

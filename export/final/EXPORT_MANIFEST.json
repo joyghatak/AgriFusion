@@ -1,0 +1,68 @@
+{
+  "files": {
+    "ablation_table.csv": {
+      "bytes": 1228,
+      "sha256": "cd88d8d540c50f9c7078ef4e78e8c50a95927180c7cf5ad83ef0d014e0350909"
+    },
+    "agrifusion_data.py": {
+      "bytes": 1995,
+      "sha256": "927bc6a55ad5332a509310596528d6c9c8110e4c146b06aa78d0f594ee6d7f7e"
+    },
+    "agrifusion_inference.py": {
+      "bytes": 3023,
+      "sha256": "126ba6d2a84c3730e90cb58d193ff1f116719c34806861407fbf9d20d2525c5c"
+    },
+    "agrifusion_model.py": {
+      "bytes": 7567,
+      "sha256": "c50b150144f0ed532d4a8e023f67c46fd0aa9792c01397a919eeec244abf6938"
+    },
+    "app_streamlit.py": {
+      "bytes": 1379,
+      "sha256": "7b843dbf0fd29c92c1ed73591430fb6cb86157b69fdc54dcef21f81deedb56f8"
+    },
+    "calibration.json": {
+      "bytes": 79,
+      "sha256": "d29468f70141edf4d6512228235b6cfcf5cc5590ac9e983dbb12b9424d9d7ced"
+    },
+    "class_maps.json": {
+      "bytes": 2436,
+      "sha256": "f69f27c2ac02bb2676b0a4590438e16d0c7791855b2d8309b1e8d5d25e8b3606"
+    },
+    "model.onnx": {
+      "bytes": 12955582,
+      "sha256": "2d3ef5a5d03ebe08b2908e4cdef37e72fea11e34c8d90a99b1c6eb3768f27bf3"
+    },
+    "model_card.md": {
+      "bytes": 1132,
+      "sha256": "46c94cd3ad2e30bf63adac94cfec71502a6983e000e4e0999b3e1784b1358b9b"
+    },
+    "model_meta.json": {
+      "bytes": 2673,
+      "sha256": "e67c26257d1256c512a166afa73378277019a743d5afae6e5f22858702438907"
+    },
+    "model_summary.csv": {
+      "bytes": 605,
+      "sha256": "11b3ed4a01989ccec89a3a03e319f6699fa007ee22317ef7ae2542c9b9bbdd76"
+    },
+    "model_torchscript.pt": {
+      "bytes": 13594877,
+      "sha256": "5d811d73a3bce3d7e87e65ce7ba0632f2f2214a1937e4fd80b3646c25a0bd398"
+    },
+    "model_weights.pt": {
+      "bytes": 13172363,
+      "sha256": "f2d6495515200b2bc24647738265457b4acce86273b61065b505f04fb947f009"
+    },
+    "preprocess_config.json": {
+      "bytes": 284,
+      "sha256": "1890592073569bf95284ec6f7e4a29cce6f3dfed1621b335a6f9085b5971b647"
+    },
+    "research_log.md": {
+      "bytes": 12262,
+      "sha256": "00ecbbe200c091f92e6cc59d079e7cab47d4a2ec9356bacf97a5a5d0abb6dfc8"
+    }
+  },
+  "checks": {
+    "torchscript_max_abs_diff": 0.0,
+    "onnx_verification": "onnxruntime not installed \u2014 file exported but not numerically verified"
+  }
+}

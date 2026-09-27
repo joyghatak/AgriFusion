@@ -1,0 +1,577 @@
+crop_label,A,B,C,n_datasets,total
+tomato,16077,26,267,3,16370
+soybean,11845,30,270,3,12145
+maize,4787,31,304,3,5122
+rice,4687,29,268,3,4984
+wheat,3369,31,292,3,3692
+cherry,1958,32,278,3,2268
+tea,1929,23,299,3,2251
+coffee,1103,29,322,3,1454
+grape,14132,0,261,2,14393
+apple,3327,0,264,2,3591
+cassava,2636,0,295,2,2931
+potato,2341,0,263,2,2604
+strawberry,1565,0,290,2,1855
+pomegranate,559,0,298,2,857
+cucumber,691,31,0,2,722
+sugarcane,600,25,0,2,625
+chilli,500,23,0,2,523
+olive,0,30,342,2,372
+coconut,0,25,306,2,331
+banana,0,31,284,2,315
+pineapple,0,25,273,2,298
+almond,0,21,274,2,295
+papaya,0,23,267,2,290
+clove,0,30,256,2,286
+jute,0,23,252,2,275
+lemon,236,28,0,2,264
+peach,2660,0,0,1,2660
+bell pepper,2606,0,0,1,2606
+jamun,624,0,0,1,624
+bgr 224x224 carrots and turnips,0,0,617,1,617
+gray 224x224 carrots and turnips,0,0,617,1,617
+rgb 224x224 carrots and turnips,0,0,617,1,617
+bgr 224x224 aji pepper,0,0,447,1,447
+gray 224x224 aji pepper,0,0,447,1,447
+rgb 224x224 aji pepper,0,0,447,1,447
+mango,435,0,0,1,435
+bgr 224x224 brussels sprout,0,0,429,1,429
+gray 224x224 brussels sprout,0,0,429,1,429
+rgb 224x224 brussels sprout,0,0,429,1,429
+bgr 224x224 artichoke,0,0,420,1,420
+gray 224x224 artichoke,0,0,420,1,420
+rgb 224x224 artichoke,0,0,420,1,420
+gauva,419,0,0,1,419
+bgr 224x224 amaranth,0,0,415,1,415
+gray 224x224 amaranth,0,0,415,1,415
+rgb 224x224 amaranth,0,0,415,1,415
+bgr 224x224 blueberries,0,0,413,1,413
+gray 224x224 blueberries,0,0,413,1,413
+rgb 224x224 blueberries,0,0,413,1,413
+bgr 224x224 bananas,0,0,410,1,410
+gray 224x224 bananas,0,0,410,1,410
+rgb 224x224 bananas,0,0,410,1,410
+bgr 224x224 buckwheat,0,0,409,1,409
+gray 224x224 buckwheat,0,0,409,1,409
+rgb 224x224 buckwheat,0,0,409,1,409
+bgr 224x224 bok choy,0,0,405,1,405
+gray 224x224 bok choy,0,0,405,1,405
+rgb 224x224 bok choy,0,0,405,1,405
+bgr 224x224 avocados,0,0,404,1,404
+bgr 224x224 cashew nuts,0,0,404,1,404
+bgr 224x224 cinnamon,0,0,404,1,404
+gray 224x224 avocados,0,0,404,1,404
+gray 224x224 cashew nuts,0,0,404,1,404
+gray 224x224 cinnamon,0,0,404,1,404
+rgb 224x224 avocados,0,0,404,1,404
+rgb 224x224 cashew nuts,0,0,404,1,404
+rgb 224x224 cinnamon,0,0,404,1,404
+bgr 224x224 almonds,0,0,399,1,399
+gray 224x224 almonds,0,0,399,1,399
+rgb 224x224 almonds,0,0,399,1,399
+bgr 224x224 beets,0,0,397,1,397
+gray 224x224 beets,0,0,397,1,397
+rgb 224x224 beets,0,0,397,1,397
+bgr 224x224 broccoli,0,0,395,1,395
+gray 224x224 broccoli,0,0,395,1,395
+rgb 224x224 broccoli,0,0,395,1,395
+bgr 224x224 barley,0,0,389,1,389
+gray 224x224 barley,0,0,389,1,389
+rgb 224x224 barley,0,0,389,1,389
+bgr 224x224 brazil nuts,0,0,387,1,387
+gray 224x224 brazil nuts,0,0,387,1,387
+rgb 224x224 brazil nuts,0,0,387,1,387
+bgr 224x224 apples,0,0,372,1,372
+gray 224x224 apples,0,0,372,1,372
+rgb 224x224 apples,0,0,372,1,372
+bgr 224x224 cloves,0,0,361,1,361
+gray 224x224 cloves,0,0,361,1,361
+rgb 224x224 cloves,0,0,361,1,361
+bgr 224x224 black pepper,0,0,355,1,355
+gray 224x224 black pepper,0,0,355,1,355
+rgb 224x224 black pepper,0,0,355,1,355
+pumpkins squash and gourds,0,0,346,1,346
+bgr 224x224 pumpkins squash and gourds,0,0,345,1,345
+gray 224x224 pumpkins squash and gourds,0,0,345,1,345
+jackfruit,0,0,345,1,345
+rgb 224x224 pumpkins squash and gourds,0,0,345,1,345
+bgr 224x224 jackfruit,0,0,343,1,343
+gray 224x224 jackfruit,0,0,343,1,343
+rgb 224x224 jackfruit,0,0,343,1,343
+bgr 224x224 olives,0,0,341,1,341
+gray 224x224 olives,0,0,341,1,341
+rgb 224x224 olives,0,0,341,1,341
+chestnuts,0,0,340,1,340
+bgr 224x224 chestnuts,0,0,338,1,338
+gray 224x224 chestnuts,0,0,338,1,338
+rgb 224x224 chestnuts,0,0,338,1,338
+bgr 224x224 cabbages and other brassicas,0,0,333,1,333
+gray 224x224 cabbages and other brassicas,0,0,333,1,333
+rgb 224x224 cabbages and other brassicas,0,0,333,1,333
+lentils,0,0,323,1,323
+bgr 224x224 lentils,0,0,322,1,322
+gray 224x224 lentils,0,0,322,1,322
+rgb 224x224 lentils,0,0,322,1,322
+bgr 224x224 coffee,0,0,321,1,321
+cashew nuts,0,0,321,1,321
+gray 224x224 coffee,0,0,321,1,321
+rgb 224x224 coffee,0,0,321,1,321
+maracuja,0,0,320,1,320
+bgr 224x224 maracuja,0,0,319,1,319
+gray 224x224 maracuja,0,0,319,1,319
+rgb 224x224 maracuja,0,0,319,1,319
+swiss chard,0,0,319,1,319
+bgr 224x224 swiss chard,0,0,318,1,318
+gray 224x224 swiss chard,0,0,318,1,318
+rgb 224x224 swiss chard,0,0,318,1,318
+onions,0,0,315,1,315
+rapeseed,0,0,315,1,315
+bgr 224x224 onions,0,0,314,1,314
+bgr 224x224 rapeseed,0,0,314,1,314
+gray 224x224 onions,0,0,314,1,314
+gray 224x224 rapeseed,0,0,314,1,314
+rgb 224x224 onions,0,0,314,1,314
+rgb 224x224 rapeseed,0,0,314,1,314
+flaxseed,0,0,313,1,313
+lupins,0,0,312,1,312
+bgr 224x224 lupins,0,0,311,1,311
+gray 224x224 lupins,0,0,311,1,311
+rgb 224x224 lupins,0,0,311,1,311
+bgr 224x224 flaxseed,0,0,310,1,310
+gray 224x224 flaxseed,0,0,310,1,310
+rgb 224x224 flaxseed,0,0,310,1,310
+mustard seeds,0,0,308,1,308
+scallions,0,0,308,1,308
+bgr 224x224 mustard seeds,0,0,307,1,307
+gray 224x224 mustard seeds,0,0,307,1,307
+rgb 224x224 mustard seeds,0,0,307,1,307
+bgr 224x224 scallions,0,0,306,1,306
+gray 224x224 scallions,0,0,306,1,306
+oranges,0,0,306,1,306
+rgb 224x224 scallions,0,0,306,1,306
+bgr 224x224 coconuts,0,0,305,1,305
+cocoa beans,0,0,305,1,305
+gray 224x224 coconuts,0,0,305,1,305
+rgb 224x224 coconuts,0,0,305,1,305
+bgr 224x224 cocoa beans,0,0,304,1,304
+bgr 224x224 oranges,0,0,304,1,304
+gray 224x224 cocoa beans,0,0,304,1,304
+gray 224x224 oranges,0,0,304,1,304
+rgb 224x224 cocoa beans,0,0,304,1,304
+rgb 224x224 oranges,0,0,304,1,304
+bgr 224x224 maize,0,0,303,1,303
+gray 224x224 maize,0,0,303,1,303
+rgb 224x224 maize,0,0,303,1,303
+starfruit,0,0,302,1,302
+bgr 224x224 hazelnuts,0,0,301,1,301
+bgr 224x224 starfruit,0,0,301,1,301
+gray 224x224 hazelnuts,0,0,301,1,301
+gray 224x224 starfruit,0,0,301,1,301
+hazelnuts,0,0,301,1,301
+parsley,0,0,301,1,301
+rgb 224x224 hazelnuts,0,0,301,1,301
+rgb 224x224 starfruit,0,0,301,1,301
+bgr 224x224 parsley,0,0,300,1,300
+gray 224x224 parsley,0,0,300,1,300
+rgb 224x224 parsley,0,0,300,1,300
+aji pepper,0,0,299,1,299
+bgr 224x224 tea,0,0,299,1,299
+gray 224x224 tea,0,0,299,1,299
+mustard greens,0,0,299,1,299
+rgb 224x224 tea,0,0,299,1,299
+bgr 224x224 mustard greens,0,0,298,1,298
+bgr 224x224 persimmons,0,0,298,1,298
+bgr 224x224 spinach,0,0,298,1,298
+gray 224x224 mustard greens,0,0,298,1,298
+gray 224x224 persimmons,0,0,298,1,298
+gray 224x224 spinach,0,0,298,1,298
+persimmons,0,0,298,1,298
+rgb 224x224 mustard greens,0,0,298,1,298
+rgb 224x224 persimmons,0,0,298,1,298
+rgb 224x224 spinach,0,0,298,1,298
+spinach,0,0,298,1,298
+bgr 224x224 kohlrabi,0,0,297,1,297
+bgr 224x224 pomegranates,0,0,297,1,297
+blueberries,0,0,297,1,297
+brussels sprout,0,0,297,1,297
+gray 224x224 kohlrabi,0,0,297,1,297
+gray 224x224 pomegranates,0,0,297,1,297
+kohlrabi,0,0,297,1,297
+rgb 224x224 kohlrabi,0,0,297,1,297
+rgb 224x224 pomegranates,0,0,297,1,297
+cucumbers and gherkins,0,0,296,1,296
+peas,0,0,296,1,296
+bgr 224x224 chili peppers and green peppers,0,0,294,1,294
+chili peppers and green peppers,0,0,294,1,294
+gray 224x224 chili peppers and green peppers,0,0,294,1,294
+rgb 224x224 chili peppers and green peppers,0,0,294,1,294
+sunflower seeds,0,0,294,1,294
+bgr 224x224 cucumbers and gherkins,0,0,293,1,293
+bgr 224x224 peaches and nectarines,0,0,293,1,293
+bgr 224x224 peas,0,0,293,1,293
+gray 224x224 cucumbers and gherkins,0,0,293,1,293
+gray 224x224 peaches and nectarines,0,0,293,1,293
+gray 224x224 peas,0,0,293,1,293
+oats,0,0,293,1,293
+peaches and nectarines,0,0,293,1,293
+rgb 224x224 cucumbers and gherkins,0,0,293,1,293
+rgb 224x224 peaches and nectarines,0,0,293,1,293
+rgb 224x224 peas,0,0,293,1,293
+bgr 224x224 fava bean,0,0,292,1,292
+bgr 224x224 oats,0,0,292,1,292
+bgr 224x224 sunflower seeds,0,0,292,1,292
+bgr 224x224 wheat,0,0,292,1,292
+dates,0,0,292,1,292
+fava bean,0,0,292,1,292
+gray 224x224 fava bean,0,0,292,1,292
+gray 224x224 oats,0,0,292,1,292
+gray 224x224 sunflower seeds,0,0,292,1,292
+gray 224x224 wheat,0,0,292,1,292
+rgb 224x224 fava bean,0,0,292,1,292
+rgb 224x224 oats,0,0,292,1,292
+rgb 224x224 sunflower seeds,0,0,292,1,292
+rgb 224x224 wheat,0,0,292,1,292
+chickpeas,0,0,291,1,291
+amaranth,0,0,290,1,290
+gooseberries,0,0,290,1,290
+artichoke,0,0,289,1,289
+bgr 224x224 gooseberries,0,0,289,1,289
+bgr 224x224 strawberries,0,0,289,1,289
+gray 224x224 gooseberries,0,0,289,1,289
+gray 224x224 strawberries,0,0,289,1,289
+rgb 224x224 gooseberries,0,0,289,1,289
+rgb 224x224 strawberries,0,0,289,1,289
+bgr 224x224 chickpeas,0,0,288,1,288
+bgr 224x224 rubber,0,0,288,1,288
+gray 224x224 chickpeas,0,0,288,1,288
+gray 224x224 rubber,0,0,288,1,288
+rgb 224x224 chickpeas,0,0,288,1,288
+rgb 224x224 rubber,0,0,288,1,288
+rubber,0,0,288,1,288
+walnuts,0,0,288,1,288
+bgr 224x224 dates,0,0,287,1,287
+bgr 224x224 dry peas,0,0,287,1,287
+bgr 224x224 walnuts,0,0,287,1,287
+carrots and turnips,0,0,287,1,287
+dry peas,0,0,287,1,287
+gray 224x224 dates,0,0,287,1,287
+gray 224x224 dry peas,0,0,287,1,287
+gray 224x224 walnuts,0,0,287,1,287
+rgb 224x224 dates,0,0,287,1,287
+rgb 224x224 dry peas,0,0,287,1,287
+rgb 224x224 walnuts,0,0,287,1,287
+horseradish,0,0,286,1,286
+bgr 224x224 horseradish,0,0,285,1,285
+bgr 224x224 tamarind,0,0,285,1,285
+gray 224x224 horseradish,0,0,285,1,285
+gray 224x224 tamarind,0,0,285,1,285
+rgb 224x224 horseradish,0,0,285,1,285
+rgb 224x224 tamarind,0,0,285,1,285
+tamarind,0,0,285,1,285
+bgr 224x224 lettuce and chicory,0,0,284,1,284
+buckwheat,0,0,284,1,284
+gray 224x224 lettuce and chicory,0,0,284,1,284
+lettuce and chicory,0,0,284,1,284
+rgb 224x224 lettuce and chicory,0,0,284,1,284
+yams,0,0,284,1,284
+bgr 224x224 sugar cane,0,0,283,1,283
+gray 224x224 sugar cane,0,0,283,1,283
+kale,0,0,283,1,283
+rgb 224x224 sugar cane,0,0,283,1,283
+rye,0,0,283,1,283
+sugar cane,0,0,283,1,283
+bgr 224x224 dry beans,0,0,282,1,282
+bgr 224x224 kale,0,0,282,1,282
+bgr 224x224 rye,0,0,282,1,282
+bgr 224x224 yams,0,0,282,1,282
+cauliflower,0,0,282,1,282
+dry beans,0,0,282,1,282
+gray 224x224 dry beans,0,0,282,1,282
+gray 224x224 kale,0,0,282,1,282
+gray 224x224 rye,0,0,282,1,282
+gray 224x224 yams,0,0,282,1,282
+mint,0,0,282,1,282
+rgb 224x224 dry beans,0,0,282,1,282
+rgb 224x224 kale,0,0,282,1,282
+rgb 224x224 rye,0,0,282,1,282
+rgb 224x224 yams,0,0,282,1,282
+thyme,0,0,282,1,282
+bgr 224x224 cauliflower,0,0,281,1,281
+bgr 224x224 mint,0,0,281,1,281
+bgr 224x224 thyme,0,0,281,1,281
+gray 224x224 cauliflower,0,0,281,1,281
+gray 224x224 mint,0,0,281,1,281
+gray 224x224 thyme,0,0,281,1,281
+rgb 224x224 cauliflower,0,0,281,1,281
+rgb 224x224 mint,0,0,281,1,281
+rgb 224x224 thyme,0,0,281,1,281
+avocados,0,0,280,1,280
+guavas,0,0,279,1,279
+beets,0,0,278,1,278
+cinnamon,0,0,278,1,278
+garlic,0,0,278,1,278
+saffron,0,0,278,1,278
+bgr 224x224 cherry,0,0,277,1,277
+bgr 224x224 garlic,0,0,277,1,277
+bgr 224x224 guavas,0,0,277,1,277
+broccoli,0,0,277,1,277
+gray 224x224 cherry,0,0,277,1,277
+gray 224x224 garlic,0,0,277,1,277
+gray 224x224 guavas,0,0,277,1,277
+rgb 224x224 cherry,0,0,277,1,277
+rgb 224x224 garlic,0,0,277,1,277
+rgb 224x224 guavas,0,0,277,1,277
+açaí,0,0,276,1,276
+bgr 224x224 saffron,0,0,276,1,276
+bok choy,0,0,276,1,276
+eggplants,0,0,276,1,276
+ginger,0,0,276,1,276
+gray 224x224 saffron,0,0,276,1,276
+lemons and limes,0,0,276,1,276
+plantains,0,0,276,1,276
+rgb 224x224 saffron,0,0,276,1,276
+bgr 224x224 ginger,0,0,275,1,275
+bgr 224x224 lemons and limes,0,0,275,1,275
+bgr 224x224 plantains,0,0,275,1,275
+gray 224x224 ginger,0,0,275,1,275
+gray 224x224 lemons and limes,0,0,275,1,275
+gray 224x224 plantains,0,0,275,1,275
+rgb 224x224 ginger,0,0,275,1,275
+rgb 224x224 lemons and limes,0,0,275,1,275
+rgb 224x224 plantains,0,0,275,1,275
+hemp,0,0,274,1,274
+soursop,0,0,274,1,274
+turmeric,0,0,274,1,274
+bgr 224x224 eggplants,0,0,273,1,273
+bgr 224x224 pine nuts,0,0,273,1,273
+bgr 224x224 pineapples,0,0,273,1,273
+bgr 224x224 soursop,0,0,273,1,273
+gray 224x224 eggplants,0,0,273,1,273
+gray 224x224 pine nuts,0,0,273,1,273
+gray 224x224 pineapples,0,0,273,1,273
+gray 224x224 soursop,0,0,273,1,273
+pine nuts,0,0,273,1,273
+rgb 224x224 eggplants,0,0,273,1,273
+rgb 224x224 pine nuts,0,0,273,1,273
+rgb 224x224 pineapples,0,0,273,1,273
+rgb 224x224 soursop,0,0,273,1,273
+bgr 224x224 hemp,0,0,272,1,272
+bgr 224x224 turmeric,0,0,272,1,272
+bgr 224x224 turnip greens,0,0,272,1,272
+brazil nuts,0,0,272,1,272
+gray 224x224 hemp,0,0,272,1,272
+gray 224x224 turmeric,0,0,272,1,272
+gray 224x224 turnip greens,0,0,272,1,272
+rgb 224x224 hemp,0,0,272,1,272
+rgb 224x224 turmeric,0,0,272,1,272
+rgb 224x224 turnip greens,0,0,272,1,272
+turnip greens,0,0,272,1,272
+bgr 224x224 cranberries,0,0,271,1,271
+cranberries,0,0,271,1,271
+gray 224x224 cranberries,0,0,271,1,271
+rgb 224x224 cranberries,0,0,271,1,271
+barley,0,0,270,1,270
+bgr 224x224 figs,0,0,270,1,270
+figs,0,0,270,1,270
+gray 224x224 figs,0,0,270,1,270
+rgb 224x224 figs,0,0,270,1,270
+bgr 224x224 soybeans,0,0,269,1,269
+gray 224x224 soybeans,0,0,269,1,269
+mandarins clementines satsumas,0,0,269,1,269
+rgb 224x224 soybeans,0,0,269,1,269
+bgr 224x224 celery,0,0,268,1,268
+bgr 224x224 longan,0,0,268,1,268
+bgr 224x224 rice,0,0,268,1,268
+celery,0,0,268,1,268
+flax fiber and tow,0,0,268,1,268
+gray 224x224 celery,0,0,268,1,268
+gray 224x224 longan,0,0,268,1,268
+gray 224x224 rice,0,0,268,1,268
+longan,0,0,268,1,268
+rgb 224x224 celery,0,0,268,1,268
+rgb 224x224 longan,0,0,268,1,268
+rgb 224x224 rice,0,0,268,1,268
+watermelons,0,0,268,1,268
+bgr 224x224 flax fiber and tow,0,0,267,1,267
+bgr 224x224 mandarins clementines satsumas,0,0,267,1,267
+bgr 224x224 vanilla beans,0,0,267,1,267
+gray 224x224 flax fiber and tow,0,0,267,1,267
+gray 224x224 mandarins clementines satsumas,0,0,267,1,267
+gray 224x224 vanilla beans,0,0,267,1,267
+rgb 224x224 flax fiber and tow,0,0,267,1,267
+rgb 224x224 mandarins clementines satsumas,0,0,267,1,267
+rgb 224x224 vanilla beans,0,0,267,1,267
+vanilla beans,0,0,267,1,267
+bgr 224x224 oregano,0,0,266,1,266
+bgr 224x224 watermelons,0,0,266,1,266
+gray 224x224 oregano,0,0,266,1,266
+gray 224x224 watermelons,0,0,266,1,266
+oregano,0,0,266,1,266
+rgb 224x224 oregano,0,0,266,1,266
+rgb 224x224 watermelons,0,0,266,1,266
+bgr 224x224 papayas,0,0,265,1,265
+bgr 224x224 tomatoes,0,0,265,1,265
+gray 224x224 papayas,0,0,265,1,265
+gray 224x224 tomatoes,0,0,265,1,265
+rgb 224x224 papayas,0,0,265,1,265
+rgb 224x224 tomatoes,0,0,265,1,265
+habanero pepper,0,0,264,1,264
+bgr 224x224 potatoes,0,0,263,1,263
+gray 224x224 potatoes,0,0,263,1,263
+rgb 224x224 potatoes,0,0,263,1,263
+bgr 224x224 habanero pepper,0,0,262,1,262
+bgr 224x224 sage,0,0,262,1,262
+bgr 224x224 sugar beet,0,0,262,1,262
+cotton lint,0,0,262,1,262
+gray 224x224 habanero pepper,0,0,262,1,262
+gray 224x224 sage,0,0,262,1,262
+gray 224x224 sugar beet,0,0,262,1,262
+rgb 224x224 habanero pepper,0,0,262,1,262
+rgb 224x224 sage,0,0,262,1,262
+rgb 224x224 sugar beet,0,0,262,1,262
+sage,0,0,262,1,262
+sugar beet,0,0,262,1,262
+bgr 224x224 grapes,0,0,261,1,261
+gray 224x224 grapes,0,0,261,1,261
+rgb 224x224 grapes,0,0,261,1,261
+bgr 224x224 quinoa,0,0,260,1,260
+gray 224x224 quinoa,0,0,260,1,260
+quinoa,0,0,260,1,260
+rgb 224x224 quinoa,0,0,260,1,260
+triticale,0,0,260,1,260
+bgr 224x224 cotton lint,0,0,259,1,259
+gray 224x224 cotton lint,0,0,259,1,259
+mangoes mangosteens guavas,0,0,259,1,259
+rambutan,0,0,259,1,259
+rgb 224x224 cotton lint,0,0,259,1,259
+bgr 224x224 mangoes mangosteens guavas,0,0,258,1,258
+bgr 224x224 triticale,0,0,258,1,258
+gray 224x224 mangoes mangosteens guavas,0,0,258,1,258
+gray 224x224 triticale,0,0,258,1,258
+rgb 224x224 mangoes mangosteens guavas,0,0,258,1,258
+rgb 224x224 triticale,0,0,258,1,258
+cherimoya,0,0,257,1,257
+collards,0,0,257,1,257
+oil palm fruit,0,0,257,1,257
+bgr 224x224 cherimoya,0,0,256,1,256
+bgr 224x224 collards,0,0,256,1,256
+bgr 224x224 oil palm fruit,0,0,256,1,256
+bgr 224x224 rambutan,0,0,256,1,256
+gray 224x224 cherimoya,0,0,256,1,256
+gray 224x224 collards,0,0,256,1,256
+gray 224x224 oil palm fruit,0,0,256,1,256
+gray 224x224 rambutan,0,0,256,1,256
+millet,0,0,256,1,256
+rgb 224x224 cherimoya,0,0,256,1,256
+rgb 224x224 collards,0,0,256,1,256
+rgb 224x224 oil palm fruit,0,0,256,1,256
+rgb 224x224 rambutan,0,0,256,1,256
+bgr 224x224 millet,0,0,255,1,255
+gray 224x224 millet,0,0,255,1,255
+leeks,0,0,255,1,255
+radishes and similar roots,0,0,255,1,255
+rgb 224x224 millet,0,0,255,1,255
+bgr 224x224 leeks,0,0,254,1,254
+gray 224x224 leeks,0,0,254,1,254
+rgb 224x224 leeks,0,0,254,1,254
+bgr 224x224 radishes and similar roots,0,0,253,1,253
+bgr 224x224 raspberries,0,0,253,1,253
+gray 224x224 radishes and similar roots,0,0,253,1,253
+gray 224x224 raspberries,0,0,253,1,253
+raspberries,0,0,253,1,253
+rgb 224x224 radishes and similar roots,0,0,253,1,253
+rgb 224x224 raspberries,0,0,253,1,253
+bgr 224x224 jute,0,0,252,1,252
+gray 224x224 jute,0,0,252,1,252
+rgb 224x224 jute,0,0,252,1,252
+bgr 224x224 rosemary,0,0,251,1,251
+gray 224x224 rosemary,0,0,251,1,251
+rgb 224x224 rosemary,0,0,251,1,251
+rosemary,0,0,251,1,251
+teff,0,0,251,1,251
+bgr 224x224 teff,0,0,250,1,250
+gray 224x224 teff,0,0,250,1,250
+rgb 224x224 teff,0,0,250,1,250
+sorghum,0,0,250,1,250
+taro,0,0,250,1,250
+bgr 224x224 lychee,0,0,249,1,249
+bgr 224x224 sorghum,0,0,249,1,249
+black pepper,0,0,249,1,249
+gray 224x224 lychee,0,0,249,1,249
+gray 224x224 sorghum,0,0,249,1,249
+lychee,0,0,249,1,249
+rgb 224x224 lychee,0,0,249,1,249
+rgb 224x224 sorghum,0,0,249,1,249
+bgr 224x224 taro,0,0,248,1,248
+gray 224x224 taro,0,0,248,1,248
+rgb 224x224 taro,0,0,248,1,248
+bgr 224x224 pistachios,0,0,241,1,241
+gray 224x224 pistachios,0,0,241,1,241
+pistachios,0,0,241,1,241
+rgb 224x224 pistachios,0,0,241,1,241
+bgr 224x224 sweet potatoes,0,0,239,1,239
+gray 224x224 sweet potatoes,0,0,239,1,239
+rgb 224x224 sweet potatoes,0,0,239,1,239
+sweet potatoes,0,0,239,1,239
+endive,0,0,235,1,235
+bgr 224x224 endive,0,0,234,1,234
+gray 224x224 endive,0,0,234,1,234
+rgb 224x224 endive,0,0,234,1,234
+cabbages and other brassicas,0,0,230,1,230
+guarana,0,0,223,1,223
+mung bean,0,0,222,1,222
+bgr 224x224 groundnuts,0,0,220,1,220
+bgr 224x224 hen eggs,0,0,220,1,220
+bgr 224x224 mung bean,0,0,220,1,220
+gray 224x224 groundnuts,0,0,220,1,220
+gray 224x224 hen eggs,0,0,220,1,220
+gray 224x224 mung bean,0,0,220,1,220
+groundnuts,0,0,220,1,220
+hen eggs,0,0,220,1,220
+navy bean,0,0,220,1,220
+rgb 224x224 groundnuts,0,0,220,1,220
+rgb 224x224 hen eggs,0,0,220,1,220
+rgb 224x224 mung bean,0,0,220,1,220
+bgr 224x224 navy bean,0,0,219,1,219
+gray 224x224 navy bean,0,0,219,1,219
+rgb 224x224 navy bean,0,0,219,1,219
+durian,0,0,218,1,218
+bgr 224x224 guarana,0,0,215,1,215
+gray 224x224 guarana,0,0,215,1,215
+rgb 224x224 guarana,0,0,215,1,215
+bgr 224x224 durian,0,0,214,1,214
+gray 224x224 durian,0,0,214,1,214
+rgb 224x224 durian,0,0,214,1,214
+bgr 224x224 okra,0,0,209,1,209
+gray 224x224 okra,0,0,209,1,209
+okra,0,0,209,1,209
+rgb 224x224 okra,0,0,209,1,209
+lima bean,0,0,204,1,204
+bgr 224x224 lima bean,0,0,203,1,203
+gray 224x224 lima bean,0,0,203,1,203
+rgb 224x224 lima bean,0,0,203,1,203
+bgr 224x224 pinto bean,0,0,202,1,202
+gray 224x224 pinto bean,0,0,202,1,202
+pinto bean,0,0,202,1,202
+rgb 224x224 pinto bean,0,0,202,1,202
+fonio,0,0,197,1,197
+bgr 224x224 fonio,0,0,191,1,191
+gray 224x224 fonio,0,0,191,1,191
+rgb 224x224 fonio,0,0,191,1,191
+bgr 224x224 cassava,0,0,173,1,173
+gray 224x224 cassava,0,0,173,1,173
+rgb 224x224 cassava,0,0,173,1,173
+bgr 224x224 camucamu,0,0,45,1,45
+camucamu,0,0,45,1,45
+gray 224x224 camucamu,0,0,45,1,45
+rgb 224x224 camucamu,0,0,45,1,45
+pearl millet,0,39,0,1,39
+tobacco,0,33,0,1,33
+cotton,0,32,0,1,32
+jowar,0,30,0,1,30
+mustard oil,0,28,0,1,28
+vigna radiati,0,27,0,1,27
+gram,0,25,0,1,25
+sunflower,0,24,0,1,24
+fox nut,0,23,0,1,23
+cardamom,0,22,0,1,22

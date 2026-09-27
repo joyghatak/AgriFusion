@@ -1,0 +1,47 @@
+[
+  {
+    "label": "Apple__scab",
+    "filename": "Apple__scab.jpg",
+    "path": "c:\\Users\\joygh\\OneDrive - University Of Engineering & Management\\agrifusion_runs_download\\agrifusion_runs\\demo_samples\\Apple__scab.jpg"
+  },
+  {
+    "label": "Corn__common_rust",
+    "filename": "Corn__common_rust.jpg",
+    "path": "c:\\Users\\joygh\\OneDrive - University Of Engineering & Management\\agrifusion_runs_download\\agrifusion_runs\\demo_samples\\Corn__common_rust.jpg"
+  },
+  {
+    "label": "Corn__gray_leaf_spot",
+    "filename": "Corn__gray_leaf_spot.jpg",
+    "path": "c:\\Users\\joygh\\OneDrive - University Of Engineering & Management\\agrifusion_runs_download\\agrifusion_runs\\demo_samples\\Corn__gray_leaf_spot.jpg"
+  },
+  {
+    "label": "Peach__bacterial_spot",
+    "filename": "Peach__bacterial_spot.jpg",
+    "path": "c:\\Users\\joygh\\OneDrive - University Of Engineering & Management\\agrifusion_runs_download\\agrifusion_runs\\demo_samples\\Peach__bacterial_spot.jpg"
+  },
+  {
+    "label": "Potato__late_blight",
+    "filename": "Potato__late_blight.jpg",
+    "path": "c:\\Users\\joygh\\OneDrive - University Of Engineering & Management\\agrifusion_runs_download\\agrifusion_runs\\demo_samples\\Potato__late_blight.jpg"
+  },
+  {
+    "label": "Soybean__healthy",
+    "filename": "Soybean__healthy.jpg",
+    "path": "c:\\Users\\joygh\\OneDrive - University Of Engineering & Management\\agrifusion_runs_download\\agrifusion_runs\\demo_samples\\Soybean__healthy.jpg"
+  },
+  {
+    "label": "Tomato__early_blight",
+    "filename": "Tomato__early_blight.jpg",
+    "path": "c:\\Users\\joygh\\OneDrive - University Of Engineering & Management\\agrifusion_runs_download\\agrifusion_runs\\demo_samples\\Tomato__early_blight.jpg"
+  },
+  {
+    "label": "Tomato__leaf_mold",
+    "filename": "Tomato__leaf_mold.jpg",
+    "path": "c:\\Users\\joygh\\OneDrive - University Of Engineering & Management\\agrifusion_runs_download\\agrifusion_runs\\demo_samples\\Tomato__leaf_mold.jpg"
+  },
+  {
+    "label": "Tomato__spider_mites",
+    "filename": "Tomato__spider_mites.jpg",
+    "path": "c:\\Users\\joygh\\OneDrive - University Of Engineering & Management\\agrifusion_runs_download\\agrifusion_runs\\demo_samples\\Tomato__spider_mites.jpg"
+  }
+]

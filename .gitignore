@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large dataset cache and intermediate run checkpoints
+cache/
+runs/
+
+# Large audit CSV dumps exceeding GitHub's 100MB limit
+audit/image_index.csv
+audit/manifest_with_groups.csv
+audit/splits.csv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini

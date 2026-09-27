@@ -1,0 +1,6 @@
+experiment,backbone,input,total_params_M,trainable_params_M(final phase),checkpoint_MB,weights_fp32_MB,GFLOPs,CPU_ms_bs1,GPU_ms_bs1,pretrained
+E1_mnv3L_disease,mobilenet_v3_large,3×224×224,3.241,3.081,12.56,12.56,0.429,23.62,6.13,True
+E2_mnv3L_multitask,mobilenet_v3_large,3×224×224,3.389,3.229,13.15,13.13,0.429,23.92,6.1,True
+E3_mnv3S_disease,mobilenet_v3_small,3×224×224,1.098,0.959,4.32,4.32,0.11,11.88,5.36,True
+E4_effb0_disease,efficientnet_b0,3×224×224,4.359,4.05,16.92,16.91,0.77,32.71,8.67,True
+E5_mnv3L_mt_noC,mobilenet_v3_large,3×224×224,3.389,3.229,13.15,13.13,0.429,23.22,6.07,True

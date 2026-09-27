@@ -1,0 +1,676 @@
+dataset,raw_label,disease_class,parsed_crop,parsed_condition,is_healthy,crop_method,crop_used,n_images,crop
+A,Apple__black_rot,Apple__black_rot,apple,black rot,False,separator,True,621,apple
+A,Apple__healthy,Apple__healthy,apple,healthy,True,separator,True,1649,apple
+A,Apple__rust,Apple__rust,apple,rust,False,separator,True,357,apple
+A,Apple__scab,Apple__scab,apple,scab,False,separator,True,700,apple
+A,Cassava__bacterial_blight,Cassava__bacterial_blight,cassava,bacterial blight,False,separator,True,486,cassava
+A,Cassava__brown_streak_disease,Cassava__brown_streak_disease,cassava,brown streak disease,False,separator,True,558,cassava
+A,Cassava__green_mottle,Cassava__green_mottle,cassava,green mottle,False,separator,True,471,cassava
+A,Cassava__healthy,Cassava__healthy,cassava,healthy,True,separator,True,677,cassava
+A,Cassava__mosaic_disease,Cassava__mosaic_disease,cassava,mosaic disease,False,separator,True,444,cassava
+A,Cherry__healthy,Cherry__healthy,cherry,healthy,True,separator,True,906,cherry
+A,Cherry__powdery_mildew,Cherry__powdery_mildew,cherry,powdery mildew,False,separator,True,1052,cherry
+A,Chili__healthy,Chili__healthy,chilli,healthy,True,separator,True,100,chilli
+A,Chili__leaf curl,Chili__leaf curl,chilli,leaf curl,False,separator,True,100,chilli
+A,Chili__leaf spot,Chili__leaf spot,chilli,leaf spot,False,separator,True,100,chilli
+A,Chili__whitefly,Chili__whitefly,chilli,whitefly,False,separator,True,100,chilli
+A,Chili__yellowish,Chili__yellowish,chilli,yellowish,False,separator,True,100,chilli
+A,Coffee__cercospora_leaf_spot,Coffee__cercospora_leaf_spot,coffee,cercospora leaf spot,False,separator,True,55,coffee
+A,Coffee__healthy,Coffee__healthy,coffee,healthy,True,separator,True,439,coffee
+A,Coffee__red_spider_mite,Coffee__red_spider_mite,coffee,red spider mite,False,separator,True,167,coffee
+A,Coffee__rust,Coffee__rust,coffee,rust,False,separator,True,442,coffee
+A,Corn__common_rust,Corn__common_rust,maize,common rust,False,separator,True,1308,maize
+A,Corn__gray_leaf_spot,Corn__gray_leaf_spot,maize,gray leaf spot,False,separator,True,1094,maize
+A,Corn__healthy,Corn__healthy,maize,healthy,True,separator,True,1162,maize
+A,Corn__northern_leaf_blight,Corn__northern_leaf_blight,maize,northern leaf blight,False,separator,True,1223,maize
+A,Cucumber__diseased,Cucumber__diseased,cucumber,diseased,False,separator,True,350,cucumber
+A,Cucumber__healthy,Cucumber__healthy,cucumber,healthy,True,separator,True,341,cucumber
+A,Gauva__diseased,Gauva__diseased,gauva,diseased,False,separator,True,142,gauva
+A,Gauva__healthy,Gauva__healthy,gauva,healthy,True,separator,True,277,gauva
+A,Grape__black_measles,Grape__black_measles,grape,black measles,False,separator,True,1383,grape
+A,Grape__black_rot,Grape__black_rot,grape,black rot,False,separator,True,11390,grape
+A,Grape__healthy,Grape__healthy,grape,healthy,True,separator,True,470,grape
+A,Grape__leaf_blight_(isariopsis_leaf_spot),Grape__leaf_blight_(isariopsis_leaf_spot),grape,leaf blight (isariopsis leaf spot),False,separator,True,889,grape
+A,Jamun__diseased,Jamun__diseased,jamun,diseased,False,separator,True,345,jamun
+A,Jamun__healthy,Jamun__healthy,jamun,healthy,True,separator,True,279,jamun
+A,Lemon__diseased,Lemon__diseased,lemon,diseased,False,separator,True,77,lemon
+A,Lemon__healthy,Lemon__healthy,lemon,healthy,True,separator,True,159,lemon
+A,Mango__diseased,Mango__diseased,mango,diseased,False,separator,True,265,mango
+A,Mango__healthy,Mango__healthy,mango,healthy,True,separator,True,170,mango
+A,Peach__bacterial_spot,Peach__bacterial_spot,peach,bacterial spot,False,separator,True,2297,peach
+A,Peach__healthy,Peach__healthy,peach,healthy,True,separator,True,363,peach
+A,Pepper_bell__bacterial_spot,Pepper_bell__bacterial_spot,bell pepper,bacterial spot,False,separator,True,1067,bell pepper
+A,Pepper_bell__healthy,Pepper_bell__healthy,bell pepper,healthy,True,separator,True,1539,bell pepper
+A,Pomegranate__diseased,Pomegranate__diseased,pomegranate,diseased,False,separator,True,272,pomegranate
+A,Pomegranate__healthy,Pomegranate__healthy,pomegranate,healthy,True,separator,True,287,pomegranate
+A,Potato__early_blight,Potato__early_blight,potato,early blight,False,separator,True,1096,potato
+A,Potato__healthy,Potato__healthy,potato,healthy,True,separator,True,152,potato
+A,Potato__late_blight,Potato__late_blight,potato,late blight,False,separator,True,1093,potato
+A,Rice__brown_spot,Rice__brown_spot,rice,brown spot,False,separator,True,653,rice
+A,Rice__healthy,Rice__healthy,rice,healthy,True,separator,True,1488,rice
+A,Rice__hispa,Rice__hispa,rice,hispa,False,separator,True,565,rice
+A,Rice__leaf_blast,Rice__leaf_blast,rice,leaf blast,False,separator,True,981,rice
+A,Rice__neck_blast,Rice__neck_blast,rice,neck blast,False,separator,True,1000,rice
+A,Soybean__bacterial_blight,Soybean__bacterial_blight,soybean,bacterial blight,False,separator,True,56,soybean
+A,Soybean__caterpillar,Soybean__caterpillar,soybean,caterpillar,False,separator,True,3309,soybean
+A,Soybean__diabrotica_speciosa,Soybean__diabrotica_speciosa,soybean,diabrotica speciosa,False,separator,True,2205,soybean
+A,Soybean__downy_mildew,Soybean__downy_mildew,soybean,downy mildew,False,separator,True,51,soybean
+A,Soybean__healthy,Soybean__healthy,soybean,healthy,True,separator,True,5998,soybean
+A,Soybean__mosaic_virus,Soybean__mosaic_virus,soybean,mosaic virus,False,separator,True,22,soybean
+A,Soybean__powdery_mildew,Soybean__powdery_mildew,soybean,powdery mildew,False,separator,True,77,soybean
+A,Soybean__rust,Soybean__rust,soybean,rust,False,separator,True,65,soybean
+A,Soybean__southern_blight,Soybean__southern_blight,soybean,southern blight,False,separator,True,62,soybean
+A,Strawberry___leaf_scorch,Strawberry___leaf_scorch,strawberry,leaf scorch,False,separator,True,1109,strawberry
+A,Strawberry__healthy,Strawberry__healthy,strawberry,healthy,True,separator,True,456,strawberry
+A,Sugarcane__bacterial_blight,Sugarcane__bacterial_blight,sugarcane,bacterial blight,False,separator,True,100,sugarcane
+A,Sugarcane__healthy,Sugarcane__healthy,sugarcane,healthy,True,separator,True,180,sugarcane
+A,Sugarcane__red_rot,Sugarcane__red_rot,sugarcane,red rot,False,separator,True,174,sugarcane
+A,Sugarcane__red_stripe,Sugarcane__red_stripe,sugarcane,red stripe,False,separator,True,53,sugarcane
+A,Sugarcane__rust,Sugarcane__rust,sugarcane,rust,False,separator,True,93,sugarcane
+A,Tea__algal_leaf,Tea__algal_leaf,tea,algal leaf,False,separator,True,339,tea
+A,Tea__anthracnose,Tea__anthracnose,tea,anthracnose,False,separator,True,300,tea
+A,Tea__bird_eye_spot,Tea__bird_eye_spot,tea,bird eye spot,False,separator,True,300,tea
+A,Tea__brown_blight,Tea__brown_blight,tea,brown blight,False,separator,True,339,tea
+A,Tea__healthy,Tea__healthy,tea,healthy,True,separator,True,222,tea
+A,Tea__red_leaf_spot,Tea__red_leaf_spot,tea,red leaf spot,False,separator,True,429,tea
+A,Tomato__bacterial_spot,Tomato__bacterial_spot,tomato,bacterial spot,False,separator,True,2136,tomato
+A,Tomato__early_blight,Tomato__early_blight,tomato,early blight,False,separator,True,1009,tomato
+A,Tomato__healthy,Tomato__healthy,tomato,healthy,True,separator,True,1598,tomato
+A,Tomato__late_blight,Tomato__late_blight,tomato,late blight,False,separator,True,1919,tomato
+A,Tomato__leaf_mold,Tomato__leaf_mold,tomato,leaf mold,False,separator,True,957,tomato
+A,Tomato__mosaic_virus,Tomato__mosaic_virus,tomato,mosaic virus,False,separator,True,382,tomato
+A,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,tomato,septoria leaf spot,False,separator,True,1782,tomato
+A,Tomato__spider_mites_(two_spotted_spider_mite),Tomato__spider_mites_(two_spotted_spider_mite),tomato,spider mites (two spotted spider mite),False,separator,True,1676,tomato
+A,Tomato__target_spot,Tomato__target_spot,tomato,target spot,False,separator,True,1404,tomato
+A,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,tomato,yellow leaf curl virus,False,separator,True,3214,tomato
+A,Wheat__brown_rust,Wheat__brown_rust,wheat,brown rust,False,separator,True,915,wheat
+A,Wheat__healthy,Wheat__healthy,wheat,healthy,True,separator,True,1225,wheat
+A,Wheat__septoria,Wheat__septoria,wheat,septoria,False,separator,True,97,wheat
+A,Wheat__yellow_rust,Wheat__yellow_rust,wheat,yellow rust,False,separator,True,1132,wheat
+B,Pearl_millet(bajra),,pearl millet,,,folder_is_crop,True,39,pearl millet
+B,Tobacco-plant,,tobacco,,,folder_is_crop,True,33,tobacco
+B,Cherry,,cherry,,,folder_is_crop,True,32,cherry
+B,cotton,,cotton,,,folder_is_crop,True,32,cotton
+B,Cucumber,,cucumber,,,folder_is_crop,True,31,cucumber
+B,banana,,banana,,,folder_is_crop,True,31,banana
+B,maize,,maize,,,folder_is_crop,True,31,maize
+B,wheat,,wheat,,,folder_is_crop,True,31,wheat
+B,clove,,clove,,,folder_is_crop,True,30,clove
+B,soyabean,,soybean,,,folder_is_crop,True,30,soybean
+B,jowar,,jowar,,,folder_is_crop,True,30,jowar
+B,Olive-tree,,olive,,,folder_is_crop,True,30,olive
+B,rice,,rice,,,folder_is_crop,True,29,rice
+B,Coffee-plant,,coffee,,,folder_is_crop,True,29,coffee
+B,mustard-oil,,mustard oil,,,folder_is_crop,True,28,mustard oil
+B,Lemon,,lemon,,,folder_is_crop,True,28,lemon
+B,vigna-radiati(Mung),,vigna radiati,,,folder_is_crop,True,27,vigna radiati
+B,tomato,,tomato,,,folder_is_crop,True,26,tomato
+B,coconut,,coconut,,,folder_is_crop,True,25,coconut
+B,sugarcane,,sugarcane,,,folder_is_crop,True,25,sugarcane
+B,gram,,gram,,,folder_is_crop,True,25,gram
+B,pineapple,,pineapple,,,folder_is_crop,True,25,pineapple
+B,sunflower,,sunflower,,,folder_is_crop,True,24,sunflower
+B,jute,,jute,,,folder_is_crop,True,23,jute
+B,chilli,,chilli,,,folder_is_crop,True,23,chilli
+B,Fox_nut(Makhana),,fox nut,,,folder_is_crop,True,23,fox nut
+B,papaya,,papaya,,,folder_is_crop,True,23,papaya
+B,tea,,tea,,,folder_is_crop,True,23,tea
+B,cardamom,,cardamom,,,folder_is_crop,True,22,cardamom
+B,almond,,almond,,,folder_is_crop,True,21,almond
+C,GRAY_224x224___Carrots and turnips plant,,gray 224x224 carrots and turnips,,,folder_is_crop,True,617,gray 224x224 carrots and turnips
+C,BGR_224x224___Carrots and turnips plant,,bgr 224x224 carrots and turnips,,,folder_is_crop,True,617,bgr 224x224 carrots and turnips
+C,RGB_224x224___Carrots and turnips plant,,rgb 224x224 carrots and turnips,,,folder_is_crop,True,617,rgb 224x224 carrots and turnips
+C,RGB_224x224___Aji pepper plant,,rgb 224x224 aji pepper,,,folder_is_crop,True,447,rgb 224x224 aji pepper
+C,BGR_224x224___Aji pepper plant,,bgr 224x224 aji pepper,,,folder_is_crop,True,447,bgr 224x224 aji pepper
+C,GRAY_224x224___Aji pepper plant,,gray 224x224 aji pepper,,,folder_is_crop,True,447,gray 224x224 aji pepper
+C,GRAY_224x224___Brussels sprout plant,,gray 224x224 brussels sprout,,,folder_is_crop,True,429,gray 224x224 brussels sprout
+C,RGB_224x224___Brussels sprout plant,,rgb 224x224 brussels sprout,,,folder_is_crop,True,429,rgb 224x224 brussels sprout
+C,BGR_224x224___Brussels sprout plant,,bgr 224x224 brussels sprout,,,folder_is_crop,True,429,bgr 224x224 brussels sprout
+C,GRAY_224x224___Artichoke plant,,gray 224x224 artichoke,,,folder_is_crop,True,420,gray 224x224 artichoke
+C,BGR_224x224___Artichoke plant,,bgr 224x224 artichoke,,,folder_is_crop,True,420,bgr 224x224 artichoke
+C,RGB_224x224___Artichoke plant,,rgb 224x224 artichoke,,,folder_is_crop,True,420,rgb 224x224 artichoke
+C,RGB_224x224___Amaranth plant,,rgb 224x224 amaranth,,,folder_is_crop,True,415,rgb 224x224 amaranth
+C,BGR_224x224___Amaranth plant,,bgr 224x224 amaranth,,,folder_is_crop,True,415,bgr 224x224 amaranth
+C,GRAY_224x224___Amaranth plant,,gray 224x224 amaranth,,,folder_is_crop,True,415,gray 224x224 amaranth
+C,RGB_224x224___Blueberries plant,,rgb 224x224 blueberries,,,folder_is_crop,True,413,rgb 224x224 blueberries
+C,GRAY_224x224___Blueberries plant,,gray 224x224 blueberries,,,folder_is_crop,True,413,gray 224x224 blueberries
+C,BGR_224x224___Blueberries plant,,bgr 224x224 blueberries,,,folder_is_crop,True,413,bgr 224x224 blueberries
+C,BGR_224x224___Bananas plant,,bgr 224x224 bananas,,,folder_is_crop,True,410,bgr 224x224 bananas
+C,GRAY_224x224___Bananas plant,,gray 224x224 bananas,,,folder_is_crop,True,410,gray 224x224 bananas
+C,RGB_224x224___Bananas plant,,rgb 224x224 bananas,,,folder_is_crop,True,410,rgb 224x224 bananas
+C,BGR_224x224___Buckwheat plant,,bgr 224x224 buckwheat,,,folder_is_crop,True,409,bgr 224x224 buckwheat
+C,GRAY_224x224___Buckwheat plant,,gray 224x224 buckwheat,,,folder_is_crop,True,409,gray 224x224 buckwheat
+C,RGB_224x224___Buckwheat plant,,rgb 224x224 buckwheat,,,folder_is_crop,True,409,rgb 224x224 buckwheat
+C,RGB_224x224___Bok choy plant,,rgb 224x224 bok choy,,,folder_is_crop,True,405,rgb 224x224 bok choy
+C,GRAY_224x224___Bok choy plant,,gray 224x224 bok choy,,,folder_is_crop,True,405,gray 224x224 bok choy
+C,BGR_224x224___Bok choy plant,,bgr 224x224 bok choy,,,folder_is_crop,True,405,bgr 224x224 bok choy
+C,BGR_224x224___Cinnamon plant,,bgr 224x224 cinnamon,,,folder_is_crop,True,404,bgr 224x224 cinnamon
+C,BGR_224x224___Cashew nuts plant,,bgr 224x224 cashew nuts,,,folder_is_crop,True,404,bgr 224x224 cashew nuts
+C,GRAY_224x224___Avocados plant,,gray 224x224 avocados,,,folder_is_crop,True,404,gray 224x224 avocados
+C,RGB_224x224___Cashew nuts plant,,rgb 224x224 cashew nuts,,,folder_is_crop,True,404,rgb 224x224 cashew nuts
+C,RGB_224x224___Avocados plant,,rgb 224x224 avocados,,,folder_is_crop,True,404,rgb 224x224 avocados
+C,GRAY_224x224___Cinnamon plant,,gray 224x224 cinnamon,,,folder_is_crop,True,404,gray 224x224 cinnamon
+C,BGR_224x224___Avocados plant,,bgr 224x224 avocados,,,folder_is_crop,True,404,bgr 224x224 avocados
+C,GRAY_224x224___Cashew nuts plant,,gray 224x224 cashew nuts,,,folder_is_crop,True,404,gray 224x224 cashew nuts
+C,RGB_224x224___Cinnamon plant,,rgb 224x224 cinnamon,,,folder_is_crop,True,404,rgb 224x224 cinnamon
+C,RGB_224x224___Almonds plant,,rgb 224x224 almonds,,,folder_is_crop,True,399,rgb 224x224 almonds
+C,GRAY_224x224___Almonds plant,,gray 224x224 almonds,,,folder_is_crop,True,399,gray 224x224 almonds
+C,BGR_224x224___Almonds plant,,bgr 224x224 almonds,,,folder_is_crop,True,399,bgr 224x224 almonds
+C,GRAY_224x224___Beets plant,,gray 224x224 beets,,,folder_is_crop,True,397,gray 224x224 beets
+C,BGR_224x224___Beets plant,,bgr 224x224 beets,,,folder_is_crop,True,397,bgr 224x224 beets
+C,RGB_224x224___Beets plant,,rgb 224x224 beets,,,folder_is_crop,True,397,rgb 224x224 beets
+C,GRAY_224x224___Broccoli plant,,gray 224x224 broccoli,,,folder_is_crop,True,395,gray 224x224 broccoli
+C,BGR_224x224___Broccoli plant,,bgr 224x224 broccoli,,,folder_is_crop,True,395,bgr 224x224 broccoli
+C,RGB_224x224___Broccoli plant,,rgb 224x224 broccoli,,,folder_is_crop,True,395,rgb 224x224 broccoli
+C,GRAY_224x224___Barley plant,,gray 224x224 barley,,,folder_is_crop,True,389,gray 224x224 barley
+C,BGR_224x224___Barley plant,,bgr 224x224 barley,,,folder_is_crop,True,389,bgr 224x224 barley
+C,RGB_224x224___Barley plant,,rgb 224x224 barley,,,folder_is_crop,True,389,rgb 224x224 barley
+C,RGB_224x224___Brazil nuts plant,,rgb 224x224 brazil nuts,,,folder_is_crop,True,387,rgb 224x224 brazil nuts
+C,GRAY_224x224___Brazil nuts plant,,gray 224x224 brazil nuts,,,folder_is_crop,True,387,gray 224x224 brazil nuts
+C,BGR_224x224___Brazil nuts plant,,bgr 224x224 brazil nuts,,,folder_is_crop,True,387,bgr 224x224 brazil nuts
+C,RGB_224x224___Apples plant,,rgb 224x224 apples,,,folder_is_crop,True,372,rgb 224x224 apples
+C,GRAY_224x224___Apples plant,,gray 224x224 apples,,,folder_is_crop,True,372,gray 224x224 apples
+C,BGR_224x224___Apples plant,,bgr 224x224 apples,,,folder_is_crop,True,372,bgr 224x224 apples
+C,RGB_224x224___Cloves plant,,rgb 224x224 cloves,,,folder_is_crop,True,361,rgb 224x224 cloves
+C,BGR_224x224___Cloves plant,,bgr 224x224 cloves,,,folder_is_crop,True,361,bgr 224x224 cloves
+C,GRAY_224x224___Cloves plant,,gray 224x224 cloves,,,folder_is_crop,True,361,gray 224x224 cloves
+C,GRAY_224x224___Black pepper plant,,gray 224x224 black pepper,,,folder_is_crop,True,355,gray 224x224 black pepper
+C,BGR_224x224___Black pepper plant,,bgr 224x224 black pepper,,,folder_is_crop,True,355,bgr 224x224 black pepper
+C,RGB_224x224___Black pepper plant,,rgb 224x224 black pepper,,,folder_is_crop,True,355,rgb 224x224 black pepper
+C,"Pumpkins, squash and gourds plant",,pumpkins squash and gourds,,,folder_is_crop,True,346,pumpkins squash and gourds
+C,Jackfruit plant,,jackfruit,,,folder_is_crop,True,345,jackfruit
+C,"BGR_224x224___Pumpkins, squash and gourds plant",,bgr 224x224 pumpkins squash and gourds,,,folder_is_crop,True,345,bgr 224x224 pumpkins squash and gourds
+C,"RGB_224x224___Pumpkins, squash and gourds plant",,rgb 224x224 pumpkins squash and gourds,,,folder_is_crop,True,345,rgb 224x224 pumpkins squash and gourds
+C,"GRAY_224x224___Pumpkins, squash and gourds plant",,gray 224x224 pumpkins squash and gourds,,,folder_is_crop,True,345,gray 224x224 pumpkins squash and gourds
+C,GRAY_224x224___Jackfruit plant,,gray 224x224 jackfruit,,,folder_is_crop,True,343,gray 224x224 jackfruit
+C,RGB_224x224___Jackfruit plant,,rgb 224x224 jackfruit,,,folder_is_crop,True,343,rgb 224x224 jackfruit
+C,BGR_224x224___Jackfruit plant,,bgr 224x224 jackfruit,,,folder_is_crop,True,343,bgr 224x224 jackfruit
+C,Olives plant,,olives,,,folder_is_crop,True,342,olive
+C,BGR_224x224___Olives plant,,bgr 224x224 olives,,,folder_is_crop,True,341,bgr 224x224 olives
+C,GRAY_224x224___Olives plant,,gray 224x224 olives,,,folder_is_crop,True,341,gray 224x224 olives
+C,RGB_224x224___Olives plant,,rgb 224x224 olives,,,folder_is_crop,True,341,rgb 224x224 olives
+C,Chestnuts plant,,chestnuts,,,folder_is_crop,True,340,chestnuts
+C,GRAY_224x224___Chestnuts plant,,gray 224x224 chestnuts,,,folder_is_crop,True,338,gray 224x224 chestnuts
+C,RGB_224x224___Chestnuts plant,,rgb 224x224 chestnuts,,,folder_is_crop,True,338,rgb 224x224 chestnuts
+C,BGR_224x224___Chestnuts plant,,bgr 224x224 chestnuts,,,folder_is_crop,True,338,bgr 224x224 chestnuts
+C,BGR_224x224___Cabbages and other brassicas plant,,bgr 224x224 cabbages and other brassicas,,,folder_is_crop,True,333,bgr 224x224 cabbages and other brassicas
+C,GRAY_224x224___Cabbages and other brassicas plant,,gray 224x224 cabbages and other brassicas,,,folder_is_crop,True,333,gray 224x224 cabbages and other brassicas
+C,RGB_224x224___Cabbages and other brassicas plant,,rgb 224x224 cabbages and other brassicas,,,folder_is_crop,True,333,rgb 224x224 cabbages and other brassicas
+C,Lentils plant,,lentils,,,folder_is_crop,True,323,lentils
+C,Coffee (green) plant,,coffee,,,folder_is_crop,True,322,coffee
+C,BGR_224x224___Lentils plant,,bgr 224x224 lentils,,,folder_is_crop,True,322,bgr 224x224 lentils
+C,RGB_224x224___Lentils plant,,rgb 224x224 lentils,,,folder_is_crop,True,322,rgb 224x224 lentils
+C,GRAY_224x224___Lentils plant,,gray 224x224 lentils,,,folder_is_crop,True,322,gray 224x224 lentils
+C,Cashew nuts plant,,cashew nuts,,,folder_is_crop,True,321,cashew nuts
+C,BGR_224x224___Coffee (green) plant,,bgr 224x224 coffee,,,folder_is_crop,True,321,bgr 224x224 coffee
+C,GRAY_224x224___Coffee (green) plant,,gray 224x224 coffee,,,folder_is_crop,True,321,gray 224x224 coffee
+C,RGB_224x224___Coffee (green) plant,,rgb 224x224 coffee,,,folder_is_crop,True,321,rgb 224x224 coffee
+C,Maracuja(Passionfruit) plant,,maracuja,,,folder_is_crop,True,320,maracuja
+C,BGR_224x224___Maracuja(Passionfruit) plant,,bgr 224x224 maracuja,,,folder_is_crop,True,319,bgr 224x224 maracuja
+C,Swiss chard plant,,swiss chard,,,folder_is_crop,True,319,swiss chard
+C,GRAY_224x224___Maracuja(Passionfruit) plant,,gray 224x224 maracuja,,,folder_is_crop,True,319,gray 224x224 maracuja
+C,RGB_224x224___Maracuja(Passionfruit) plant,,rgb 224x224 maracuja,,,folder_is_crop,True,319,rgb 224x224 maracuja
+C,GRAY_224x224___Swiss chard plant,,gray 224x224 swiss chard,,,folder_is_crop,True,318,gray 224x224 swiss chard
+C,BGR_224x224___Swiss chard plant,,bgr 224x224 swiss chard,,,folder_is_crop,True,318,bgr 224x224 swiss chard
+C,RGB_224x224___Swiss chard plant,,rgb 224x224 swiss chard,,,folder_is_crop,True,318,rgb 224x224 swiss chard
+C,Onions (dry) plant,,onions,,,folder_is_crop,True,315,onions
+C,Rapeseed (Canola) plant,,rapeseed,,,folder_is_crop,True,315,rapeseed
+C,RGB_224x224___Rapeseed (Canola) plant,,rgb 224x224 rapeseed,,,folder_is_crop,True,314,rgb 224x224 rapeseed
+C,RGB_224x224___Onions (dry) plant,,rgb 224x224 onions,,,folder_is_crop,True,314,rgb 224x224 onions
+C,GRAY_224x224___Onions (dry) plant,,gray 224x224 onions,,,folder_is_crop,True,314,gray 224x224 onions
+C,GRAY_224x224___Rapeseed (Canola) plant,,gray 224x224 rapeseed,,,folder_is_crop,True,314,gray 224x224 rapeseed
+C,BGR_224x224___Rapeseed (Canola) plant,,bgr 224x224 rapeseed,,,folder_is_crop,True,314,bgr 224x224 rapeseed
+C,BGR_224x224___Onions (dry) plant,,bgr 224x224 onions,,,folder_is_crop,True,314,bgr 224x224 onions
+C,Flaxseed (Linseed) plant,,flaxseed,,,folder_is_crop,True,313,flaxseed
+C,Lupins plant,,lupins,,,folder_is_crop,True,312,lupins
+C,GRAY_224x224___Lupins plant,,gray 224x224 lupins,,,folder_is_crop,True,311,gray 224x224 lupins
+C,RGB_224x224___Lupins plant,,rgb 224x224 lupins,,,folder_is_crop,True,311,rgb 224x224 lupins
+C,BGR_224x224___Lupins plant,,bgr 224x224 lupins,,,folder_is_crop,True,311,bgr 224x224 lupins
+C,RGB_224x224___Flaxseed (Linseed) plant,,rgb 224x224 flaxseed,,,folder_is_crop,True,310,rgb 224x224 flaxseed
+C,GRAY_224x224___Flaxseed (Linseed) plant,,gray 224x224 flaxseed,,,folder_is_crop,True,310,gray 224x224 flaxseed
+C,BGR_224x224___Flaxseed (Linseed) plant,,bgr 224x224 flaxseed,,,folder_is_crop,True,310,bgr 224x224 flaxseed
+C,Mustard seeds plant,,mustard seeds,,,folder_is_crop,True,308,mustard seeds
+C,Scallions plant,,scallions,,,folder_is_crop,True,308,scallions
+C,BGR_224x224___Mustard seeds plant,,bgr 224x224 mustard seeds,,,folder_is_crop,True,307,bgr 224x224 mustard seeds
+C,GRAY_224x224___Mustard seeds plant,,gray 224x224 mustard seeds,,,folder_is_crop,True,307,gray 224x224 mustard seeds
+C,RGB_224x224___Mustard seeds plant,,rgb 224x224 mustard seeds,,,folder_is_crop,True,307,rgb 224x224 mustard seeds
+C,Oranges plant,,oranges,,,folder_is_crop,True,306,oranges
+C,RGB_224x224___Scallions plant,,rgb 224x224 scallions,,,folder_is_crop,True,306,rgb 224x224 scallions
+C,BGR_224x224___Scallions plant,,bgr 224x224 scallions,,,folder_is_crop,True,306,bgr 224x224 scallions
+C,GRAY_224x224___Scallions plant,,gray 224x224 scallions,,,folder_is_crop,True,306,gray 224x224 scallions
+C,Coconuts plant,,coconuts,,,folder_is_crop,True,306,coconut
+C,Cocoa beans plant,,cocoa beans,,,folder_is_crop,True,305,cocoa beans
+C,BGR_224x224___Coconuts plant,,bgr 224x224 coconuts,,,folder_is_crop,True,305,bgr 224x224 coconuts
+C,GRAY_224x224___Coconuts plant,,gray 224x224 coconuts,,,folder_is_crop,True,305,gray 224x224 coconuts
+C,RGB_224x224___Coconuts plant,,rgb 224x224 coconuts,,,folder_is_crop,True,305,rgb 224x224 coconuts
+C,Maize (Corn) plant,,maize,,,folder_is_crop,True,304,maize
+C,RGB_224x224___Oranges plant,,rgb 224x224 oranges,,,folder_is_crop,True,304,rgb 224x224 oranges
+C,GRAY_224x224___Oranges plant,,gray 224x224 oranges,,,folder_is_crop,True,304,gray 224x224 oranges
+C,GRAY_224x224___Cocoa beans plant,,gray 224x224 cocoa beans,,,folder_is_crop,True,304,gray 224x224 cocoa beans
+C,RGB_224x224___Cocoa beans plant,,rgb 224x224 cocoa beans,,,folder_is_crop,True,304,rgb 224x224 cocoa beans
+C,BGR_224x224___Oranges plant,,bgr 224x224 oranges,,,folder_is_crop,True,304,bgr 224x224 oranges
+C,BGR_224x224___Cocoa beans plant,,bgr 224x224 cocoa beans,,,folder_is_crop,True,304,bgr 224x224 cocoa beans
+C,RGB_224x224___Maize (Corn) plant,,rgb 224x224 maize,,,folder_is_crop,True,303,rgb 224x224 maize
+C,BGR_224x224___Maize (Corn) plant,,bgr 224x224 maize,,,folder_is_crop,True,303,bgr 224x224 maize
+C,GRAY_224x224___Maize (Corn) plant,,gray 224x224 maize,,,folder_is_crop,True,303,gray 224x224 maize
+C,Starfruit plant,,starfruit,,,folder_is_crop,True,302,starfruit
+C,RGB_224x224___Starfruit plant,,rgb 224x224 starfruit,,,folder_is_crop,True,301,rgb 224x224 starfruit
+C,GRAY_224x224___Hazelnuts plant,,gray 224x224 hazelnuts,,,folder_is_crop,True,301,gray 224x224 hazelnuts
+C,Hazelnuts plant,,hazelnuts,,,folder_is_crop,True,301,hazelnuts
+C,BGR_224x224___Starfruit plant,,bgr 224x224 starfruit,,,folder_is_crop,True,301,bgr 224x224 starfruit
+C,GRAY_224x224___Starfruit plant,,gray 224x224 starfruit,,,folder_is_crop,True,301,gray 224x224 starfruit
+C,BGR_224x224___Hazelnuts plant,,bgr 224x224 hazelnuts,,,folder_is_crop,True,301,bgr 224x224 hazelnuts
+C,RGB_224x224___Hazelnuts plant,,rgb 224x224 hazelnuts,,,folder_is_crop,True,301,rgb 224x224 hazelnuts
+C,Parsley plant,,parsley,,,folder_is_crop,True,301,parsley
+C,GRAY_224x224___Parsley plant,,gray 224x224 parsley,,,folder_is_crop,True,300,gray 224x224 parsley
+C,BGR_224x224___Parsley plant,,bgr 224x224 parsley,,,folder_is_crop,True,300,bgr 224x224 parsley
+C,RGB_224x224___Parsley plant,,rgb 224x224 parsley,,,folder_is_crop,True,300,rgb 224x224 parsley
+C,BGR_224x224___Tea plant,,bgr 224x224 tea,,,folder_is_crop,True,299,bgr 224x224 tea
+C,Aji pepper plant,,aji pepper,,,folder_is_crop,True,299,aji pepper
+C,Mustard greens plant,,mustard greens,,,folder_is_crop,True,299,mustard greens
+C,Tea plant,,tea,,,folder_is_crop,True,299,tea
+C,RGB_224x224___Tea plant,,rgb 224x224 tea,,,folder_is_crop,True,299,rgb 224x224 tea
+C,GRAY_224x224___Tea plant,,gray 224x224 tea,,,folder_is_crop,True,299,gray 224x224 tea
+C,RGB_224x224___Persimmons plant,,rgb 224x224 persimmons,,,folder_is_crop,True,298,rgb 224x224 persimmons
+C,BGR_224x224___Spinach plant,,bgr 224x224 spinach,,,folder_is_crop,True,298,bgr 224x224 spinach
+C,BGR_224x224___Mustard greens plant,,bgr 224x224 mustard greens,,,folder_is_crop,True,298,bgr 224x224 mustard greens
+C,Persimmons plant,,persimmons,,,folder_is_crop,True,298,persimmons
+C,RGB_224x224___Mustard greens plant,,rgb 224x224 mustard greens,,,folder_is_crop,True,298,rgb 224x224 mustard greens
+C,RGB_224x224___Spinach plant,,rgb 224x224 spinach,,,folder_is_crop,True,298,rgb 224x224 spinach
+C,GRAY_224x224___Mustard greens plant,,gray 224x224 mustard greens,,,folder_is_crop,True,298,gray 224x224 mustard greens
+C,BGR_224x224___Persimmons plant,,bgr 224x224 persimmons,,,folder_is_crop,True,298,bgr 224x224 persimmons
+C,GRAY_224x224___Persimmons plant,,gray 224x224 persimmons,,,folder_is_crop,True,298,gray 224x224 persimmons
+C,GRAY_224x224___Spinach plant,,gray 224x224 spinach,,,folder_is_crop,True,298,gray 224x224 spinach
+C,Pomegranates plant,,pomegranates,,,folder_is_crop,True,298,pomegranate
+C,Spinach plant,,spinach,,,folder_is_crop,True,298,spinach
+C,BGR_224x224___Pomegranates plant,,bgr 224x224 pomegranates,,,folder_is_crop,True,297,bgr 224x224 pomegranates
+C,Kohlrabi plant,,kohlrabi,,,folder_is_crop,True,297,kohlrabi
+C,RGB_224x224___Pomegranates plant,,rgb 224x224 pomegranates,,,folder_is_crop,True,297,rgb 224x224 pomegranates
+C,BGR_224x224___Kohlrabi plant,,bgr 224x224 kohlrabi,,,folder_is_crop,True,297,bgr 224x224 kohlrabi
+C,Blueberries plant,,blueberries,,,folder_is_crop,True,297,blueberries
+C,GRAY_224x224___Kohlrabi plant,,gray 224x224 kohlrabi,,,folder_is_crop,True,297,gray 224x224 kohlrabi
+C,GRAY_224x224___Pomegranates plant,,gray 224x224 pomegranates,,,folder_is_crop,True,297,gray 224x224 pomegranates
+C,Brussels sprout plant,,brussels sprout,,,folder_is_crop,True,297,brussels sprout
+C,RGB_224x224___Kohlrabi plant,,rgb 224x224 kohlrabi,,,folder_is_crop,True,297,rgb 224x224 kohlrabi
+C,Peas (Green) plant,,peas,,,folder_is_crop,True,296,peas
+C,Cucumbers and gherkins plant,,cucumbers and gherkins,,,folder_is_crop,True,296,cucumbers and gherkins
+C,Cassava plant,,cassava,,,folder_is_crop,True,295,cassava
+C,RGB_224x224___Chili peppers and green peppers plant,,rgb 224x224 chili peppers and green peppers,,,folder_is_crop,True,294,rgb 224x224 chili peppers and green peppers
+C,Chili peppers and green peppers plant,,chili peppers and green peppers,,,folder_is_crop,True,294,chili peppers and green peppers
+C,Sunflower seeds plant,,sunflower seeds,,,folder_is_crop,True,294,sunflower seeds
+C,GRAY_224x224___Chili peppers and green peppers plant,,gray 224x224 chili peppers and green peppers,,,folder_is_crop,True,294,gray 224x224 chili peppers and green peppers
+C,BGR_224x224___Chili peppers and green peppers plant,,bgr 224x224 chili peppers and green peppers,,,folder_is_crop,True,294,bgr 224x224 chili peppers and green peppers
+C,Oats plant,,oats,,,folder_is_crop,True,293,oats
+C,Peaches and nectarines plant,,peaches and nectarines,,,folder_is_crop,True,293,peaches and nectarines
+C,RGB_224x224___Peaches and nectarines plant,,rgb 224x224 peaches and nectarines,,,folder_is_crop,True,293,rgb 224x224 peaches and nectarines
+C,RGB_224x224___Peas (Green) plant,,rgb 224x224 peas,,,folder_is_crop,True,293,rgb 224x224 peas
+C,RGB_224x224___Cucumbers and gherkins plant,,rgb 224x224 cucumbers and gherkins,,,folder_is_crop,True,293,rgb 224x224 cucumbers and gherkins
+C,GRAY_224x224___Cucumbers and gherkins plant,,gray 224x224 cucumbers and gherkins,,,folder_is_crop,True,293,gray 224x224 cucumbers and gherkins
+C,BGR_224x224___Peas (Green) plant,,bgr 224x224 peas,,,folder_is_crop,True,293,bgr 224x224 peas
+C,GRAY_224x224___Peas (Green) plant,,gray 224x224 peas,,,folder_is_crop,True,293,gray 224x224 peas
+C,BGR_224x224___Peaches and nectarines plant,,bgr 224x224 peaches and nectarines,,,folder_is_crop,True,293,bgr 224x224 peaches and nectarines
+C,GRAY_224x224___Peaches and nectarines plant,,gray 224x224 peaches and nectarines,,,folder_is_crop,True,293,gray 224x224 peaches and nectarines
+C,BGR_224x224___Cucumbers and gherkins plant,,bgr 224x224 cucumbers and gherkins,,,folder_is_crop,True,293,bgr 224x224 cucumbers and gherkins
+C,RGB_224x224___Fava bean plant,,rgb 224x224 fava bean,,,folder_is_crop,True,292,rgb 224x224 fava bean
+C,RGB_224x224___Oats plant,,rgb 224x224 oats,,,folder_is_crop,True,292,rgb 224x224 oats
+C,GRAY_224x224___Wheat plant,,gray 224x224 wheat,,,folder_is_crop,True,292,gray 224x224 wheat
+C,RGB_224x224___Sunflower seeds plant,,rgb 224x224 sunflower seeds,,,folder_is_crop,True,292,rgb 224x224 sunflower seeds
+C,BGR_224x224___Wheat plant,,bgr 224x224 wheat,,,folder_is_crop,True,292,bgr 224x224 wheat
+C,GRAY_224x224___Oats plant,,gray 224x224 oats,,,folder_is_crop,True,292,gray 224x224 oats
+C,RGB_224x224___Wheat plant,,rgb 224x224 wheat,,,folder_is_crop,True,292,rgb 224x224 wheat
+C,Fava bean plant,,fava bean,,,folder_is_crop,True,292,fava bean
+C,GRAY_224x224___Sunflower seeds plant,,gray 224x224 sunflower seeds,,,folder_is_crop,True,292,gray 224x224 sunflower seeds
+C,BGR_224x224___Sunflower seeds plant,,bgr 224x224 sunflower seeds,,,folder_is_crop,True,292,bgr 224x224 sunflower seeds
+C,BGR_224x224___Oats plant,,bgr 224x224 oats,,,folder_is_crop,True,292,bgr 224x224 oats
+C,Dates plant,,dates,,,folder_is_crop,True,292,dates
+C,GRAY_224x224___Fava bean plant,,gray 224x224 fava bean,,,folder_is_crop,True,292,gray 224x224 fava bean
+C,Wheat plant,,wheat,,,folder_is_crop,True,292,wheat
+C,BGR_224x224___Fava bean plant,,bgr 224x224 fava bean,,,folder_is_crop,True,292,bgr 224x224 fava bean
+C,Chickpeas plant,,chickpeas,,,folder_is_crop,True,291,chickpeas
+C,Strawberries plant,,strawberries,,,folder_is_crop,True,290,strawberry
+C,Gooseberries plant,,gooseberries,,,folder_is_crop,True,290,gooseberries
+C,Amaranth plant,,amaranth,,,folder_is_crop,True,290,amaranth
+C,GRAY_224x224___Strawberries plant,,gray 224x224 strawberries,,,folder_is_crop,True,289,gray 224x224 strawberries
+C,BGR_224x224___Strawberries plant,,bgr 224x224 strawberries,,,folder_is_crop,True,289,bgr 224x224 strawberries
+C,GRAY_224x224___Gooseberries plant,,gray 224x224 gooseberries,,,folder_is_crop,True,289,gray 224x224 gooseberries
+C,BGR_224x224___Gooseberries plant,,bgr 224x224 gooseberries,,,folder_is_crop,True,289,bgr 224x224 gooseberries
+C,RGB_224x224___Strawberries plant,,rgb 224x224 strawberries,,,folder_is_crop,True,289,rgb 224x224 strawberries
+C,Artichoke plant,,artichoke,,,folder_is_crop,True,289,artichoke
+C,RGB_224x224___Gooseberries plant,,rgb 224x224 gooseberries,,,folder_is_crop,True,289,rgb 224x224 gooseberries
+C,Walnuts plant,,walnuts,,,folder_is_crop,True,288,walnuts
+C,BGR_224x224___Rubber (natural) plant,,bgr 224x224 rubber,,,folder_is_crop,True,288,bgr 224x224 rubber
+C,GRAY_224x224___Rubber (natural) plant,,gray 224x224 rubber,,,folder_is_crop,True,288,gray 224x224 rubber
+C,BGR_224x224___Chickpeas plant,,bgr 224x224 chickpeas,,,folder_is_crop,True,288,bgr 224x224 chickpeas
+C,Rubber (natural) plant,,rubber,,,folder_is_crop,True,288,rubber
+C,RGB_224x224___Chickpeas plant,,rgb 224x224 chickpeas,,,folder_is_crop,True,288,rgb 224x224 chickpeas
+C,GRAY_224x224___Chickpeas plant,,gray 224x224 chickpeas,,,folder_is_crop,True,288,gray 224x224 chickpeas
+C,RGB_224x224___Rubber (natural) plant,,rgb 224x224 rubber,,,folder_is_crop,True,288,rgb 224x224 rubber
+C,Dry peas plant,,dry peas,,,folder_is_crop,True,287,dry peas
+C,BGR_224x224___Dates plant,,bgr 224x224 dates,,,folder_is_crop,True,287,bgr 224x224 dates
+C,GRAY_224x224___Dry peas plant,,gray 224x224 dry peas,,,folder_is_crop,True,287,gray 224x224 dry peas
+C,GRAY_224x224___Dates plant,,gray 224x224 dates,,,folder_is_crop,True,287,gray 224x224 dates
+C,GRAY_224x224___Walnuts plant,,gray 224x224 walnuts,,,folder_is_crop,True,287,gray 224x224 walnuts
+C,BGR_224x224___Dry peas plant,,bgr 224x224 dry peas,,,folder_is_crop,True,287,bgr 224x224 dry peas
+C,RGB_224x224___Walnuts plant,,rgb 224x224 walnuts,,,folder_is_crop,True,287,rgb 224x224 walnuts
+C,Carrots and turnips plant,,carrots and turnips,,,folder_is_crop,True,287,carrots and turnips
+C,RGB_224x224___Dry peas plant,,rgb 224x224 dry peas,,,folder_is_crop,True,287,rgb 224x224 dry peas
+C,BGR_224x224___Walnuts plant,,bgr 224x224 walnuts,,,folder_is_crop,True,287,bgr 224x224 walnuts
+C,RGB_224x224___Dates plant,,rgb 224x224 dates,,,folder_is_crop,True,287,rgb 224x224 dates
+C,Horseradish plant,,horseradish,,,folder_is_crop,True,286,horseradish
+C,Tamarind plant,,tamarind,,,folder_is_crop,True,285,tamarind
+C,RGB_224x224___Horseradish plant,,rgb 224x224 horseradish,,,folder_is_crop,True,285,rgb 224x224 horseradish
+C,RGB_224x224___Tamarind plant,,rgb 224x224 tamarind,,,folder_is_crop,True,285,rgb 224x224 tamarind
+C,BGR_224x224___Horseradish plant,,bgr 224x224 horseradish,,,folder_is_crop,True,285,bgr 224x224 horseradish
+C,GRAY_224x224___Tamarind plant,,gray 224x224 tamarind,,,folder_is_crop,True,285,gray 224x224 tamarind
+C,GRAY_224x224___Horseradish plant,,gray 224x224 horseradish,,,folder_is_crop,True,285,gray 224x224 horseradish
+C,BGR_224x224___Tamarind plant,,bgr 224x224 tamarind,,,folder_is_crop,True,285,bgr 224x224 tamarind
+C,Buckwheat plant,,buckwheat,,,folder_is_crop,True,284,buckwheat
+C,BGR_224x224___Lettuce and chicory plant,,bgr 224x224 lettuce and chicory,,,folder_is_crop,True,284,bgr 224x224 lettuce and chicory
+C,GRAY_224x224___Lettuce and chicory plant,,gray 224x224 lettuce and chicory,,,folder_is_crop,True,284,gray 224x224 lettuce and chicory
+C,RGB_224x224___Lettuce and chicory plant,,rgb 224x224 lettuce and chicory,,,folder_is_crop,True,284,rgb 224x224 lettuce and chicory
+C,Yams plant,,yams,,,folder_is_crop,True,284,yams
+C,Bananas plant,,bananas,,,folder_is_crop,True,284,banana
+C,Lettuce and chicory plant,,lettuce and chicory,,,folder_is_crop,True,284,lettuce and chicory
+C,Sugar cane plant,,sugar cane,,,folder_is_crop,True,283,sugar cane
+C,GRAY_224x224___Sugar cane plant,,gray 224x224 sugar cane,,,folder_is_crop,True,283,gray 224x224 sugar cane
+C,BGR_224x224___Sugar cane plant,,bgr 224x224 sugar cane,,,folder_is_crop,True,283,bgr 224x224 sugar cane
+C,Kale plant,,kale,,,folder_is_crop,True,283,kale
+C,Rye plant,,rye,,,folder_is_crop,True,283,rye
+C,RGB_224x224___Sugar cane plant,,rgb 224x224 sugar cane,,,folder_is_crop,True,283,rgb 224x224 sugar cane
+C,GRAY_224x224___Rye plant,,gray 224x224 rye,,,folder_is_crop,True,282,gray 224x224 rye
+C,BGR_224x224___Kale plant,,bgr 224x224 kale,,,folder_is_crop,True,282,bgr 224x224 kale
+C,Dry beans plant,,dry beans,,,folder_is_crop,True,282,dry beans
+C,GRAY_224x224___Dry beans plant,,gray 224x224 dry beans,,,folder_is_crop,True,282,gray 224x224 dry beans
+C,BGR_224x224___Dry beans plant,,bgr 224x224 dry beans,,,folder_is_crop,True,282,bgr 224x224 dry beans
+C,Mint plant,,mint,,,folder_is_crop,True,282,mint
+C,RGB_224x224___Dry beans plant,,rgb 224x224 dry beans,,,folder_is_crop,True,282,rgb 224x224 dry beans
+C,GRAY_224x224___Yams plant,,gray 224x224 yams,,,folder_is_crop,True,282,gray 224x224 yams
+C,RGB_224x224___Kale plant,,rgb 224x224 kale,,,folder_is_crop,True,282,rgb 224x224 kale
+C,Cauliflower plant,,cauliflower,,,folder_is_crop,True,282,cauliflower
+C,Thyme plant,,thyme,,,folder_is_crop,True,282,thyme
+C,BGR_224x224___Yams plant,,bgr 224x224 yams,,,folder_is_crop,True,282,bgr 224x224 yams
+C,RGB_224x224___Yams plant,,rgb 224x224 yams,,,folder_is_crop,True,282,rgb 224x224 yams
+C,GRAY_224x224___Kale plant,,gray 224x224 kale,,,folder_is_crop,True,282,gray 224x224 kale
+C,RGB_224x224___Rye plant,,rgb 224x224 rye,,,folder_is_crop,True,282,rgb 224x224 rye
+C,BGR_224x224___Rye plant,,bgr 224x224 rye,,,folder_is_crop,True,282,bgr 224x224 rye
+C,GRAY_224x224___Thyme plant,,gray 224x224 thyme,,,folder_is_crop,True,281,gray 224x224 thyme
+C,BGR_224x224___Mint plant,,bgr 224x224 mint,,,folder_is_crop,True,281,bgr 224x224 mint
+C,GRAY_224x224___Cauliflower plant,,gray 224x224 cauliflower,,,folder_is_crop,True,281,gray 224x224 cauliflower
+C,RGB_224x224___Cauliflower plant,,rgb 224x224 cauliflower,,,folder_is_crop,True,281,rgb 224x224 cauliflower
+C,RGB_224x224___Mint plant,,rgb 224x224 mint,,,folder_is_crop,True,281,rgb 224x224 mint
+C,GRAY_224x224___Mint plant,,gray 224x224 mint,,,folder_is_crop,True,281,gray 224x224 mint
+C,RGB_224x224___Thyme plant,,rgb 224x224 thyme,,,folder_is_crop,True,281,rgb 224x224 thyme
+C,BGR_224x224___Thyme plant,,bgr 224x224 thyme,,,folder_is_crop,True,281,bgr 224x224 thyme
+C,BGR_224x224___Cauliflower plant,,bgr 224x224 cauliflower,,,folder_is_crop,True,281,bgr 224x224 cauliflower
+C,Avocados plant,,avocados,,,folder_is_crop,True,280,avocados
+C,Guavas plant,,guavas,,,folder_is_crop,True,279,guavas
+C,Garlic plant,,garlic,,,folder_is_crop,True,278,garlic
+C,Beets plant,,beets,,,folder_is_crop,True,278,beets
+C,Saffron plant,,saffron,,,folder_is_crop,True,278,saffron
+C,Cherry plant,,cherry,,,folder_is_crop,True,278,cherry
+C,Cinnamon plant,,cinnamon,,,folder_is_crop,True,278,cinnamon
+C,RGB_224x224___Guavas plant,,rgb 224x224 guavas,,,folder_is_crop,True,277,rgb 224x224 guavas
+C,RGB_224x224___Garlic plant,,rgb 224x224 garlic,,,folder_is_crop,True,277,rgb 224x224 garlic
+C,GRAY_224x224___Cherry plant,,gray 224x224 cherry,,,folder_is_crop,True,277,gray 224x224 cherry
+C,RGB_224x224___Cherry plant,,rgb 224x224 cherry,,,folder_is_crop,True,277,rgb 224x224 cherry
+C,Broccoli plant,,broccoli,,,folder_is_crop,True,277,broccoli
+C,BGR_224x224___Garlic plant,,bgr 224x224 garlic,,,folder_is_crop,True,277,bgr 224x224 garlic
+C,BGR_224x224___Cherry plant,,bgr 224x224 cherry,,,folder_is_crop,True,277,bgr 224x224 cherry
+C,GRAY_224x224___Garlic plant,,gray 224x224 garlic,,,folder_is_crop,True,277,gray 224x224 garlic
+C,BGR_224x224___Guavas plant,,bgr 224x224 guavas,,,folder_is_crop,True,277,bgr 224x224 guavas
+C,GRAY_224x224___Guavas plant,,gray 224x224 guavas,,,folder_is_crop,True,277,gray 224x224 guavas
+C,RGB_224x224___Saffron plant,,rgb 224x224 saffron,,,folder_is_crop,True,276,rgb 224x224 saffron
+C,Açaí plant,,açaí,,,folder_is_crop,True,276,açaí
+C,BGR_224x224___Saffron plant,,bgr 224x224 saffron,,,folder_is_crop,True,276,bgr 224x224 saffron
+C,Ginger plant,,ginger,,,folder_is_crop,True,276,ginger
+C,Eggplants (Aubergines) plant,,eggplants,,,folder_is_crop,True,276,eggplants
+C,Lemons and limes plant,,lemons and limes,,,folder_is_crop,True,276,lemons and limes
+C,GRAY_224x224___Saffron plant,,gray 224x224 saffron,,,folder_is_crop,True,276,gray 224x224 saffron
+C,Plantains plant,,plantains,,,folder_is_crop,True,276,plantains
+C,Bok choy plant,,bok choy,,,folder_is_crop,True,276,bok choy
+C,RGB_224x224___Lemons and limes plant,,rgb 224x224 lemons and limes,,,folder_is_crop,True,275,rgb 224x224 lemons and limes
+C,GRAY_224x224___Plantains plant,,gray 224x224 plantains,,,folder_is_crop,True,275,gray 224x224 plantains
+C,RGB_224x224___Ginger plant,,rgb 224x224 ginger,,,folder_is_crop,True,275,rgb 224x224 ginger
+C,GRAY_224x224___Lemons and limes plant,,gray 224x224 lemons and limes,,,folder_is_crop,True,275,gray 224x224 lemons and limes
+C,RGB_224x224___Plantains plant,,rgb 224x224 plantains,,,folder_is_crop,True,275,rgb 224x224 plantains
+C,BGR_224x224___Lemons and limes plant,,bgr 224x224 lemons and limes,,,folder_is_crop,True,275,bgr 224x224 lemons and limes
+C,GRAY_224x224___Ginger plant,,gray 224x224 ginger,,,folder_is_crop,True,275,gray 224x224 ginger
+C,BGR_224x224___Ginger plant,,bgr 224x224 ginger,,,folder_is_crop,True,275,bgr 224x224 ginger
+C,BGR_224x224___Plantains plant,,bgr 224x224 plantains,,,folder_is_crop,True,275,bgr 224x224 plantains
+C,Hemp plant,,hemp,,,folder_is_crop,True,274,hemp
+C,Turmeric plant,,turmeric,,,folder_is_crop,True,274,turmeric
+C,Soursop plant,,soursop,,,folder_is_crop,True,274,soursop
+C,Almonds plant,,almonds,,,folder_is_crop,True,274,almond
+C,GRAY_224x224___Soursop plant,,gray 224x224 soursop,,,folder_is_crop,True,273,gray 224x224 soursop
+C,BGR_224x224___Eggplants (Aubergines) plant,,bgr 224x224 eggplants,,,folder_is_crop,True,273,bgr 224x224 eggplants
+C,GRAY_224x224___Pineapples plant,,gray 224x224 pineapples,,,folder_is_crop,True,273,gray 224x224 pineapples
+C,GRAY_224x224___Pine nuts plant,,gray 224x224 pine nuts,,,folder_is_crop,True,273,gray 224x224 pine nuts
+C,GRAY_224x224___Eggplants (Aubergines) plant,,gray 224x224 eggplants,,,folder_is_crop,True,273,gray 224x224 eggplants
+C,BGR_224x224___Soursop plant,,bgr 224x224 soursop,,,folder_is_crop,True,273,bgr 224x224 soursop
+C,BGR_224x224___Pine nuts plant,,bgr 224x224 pine nuts,,,folder_is_crop,True,273,bgr 224x224 pine nuts
+C,RGB_224x224___Soursop plant,,rgb 224x224 soursop,,,folder_is_crop,True,273,rgb 224x224 soursop
+C,RGB_224x224___Pineapples plant,,rgb 224x224 pineapples,,,folder_is_crop,True,273,rgb 224x224 pineapples
+C,Pineapples plant,,pineapples,,,folder_is_crop,True,273,pineapple
+C,RGB_224x224___Pine nuts plant,,rgb 224x224 pine nuts,,,folder_is_crop,True,273,rgb 224x224 pine nuts
+C,BGR_224x224___Pineapples plant,,bgr 224x224 pineapples,,,folder_is_crop,True,273,bgr 224x224 pineapples
+C,Pine nuts plant,,pine nuts,,,folder_is_crop,True,273,pine nuts
+C,RGB_224x224___Eggplants (Aubergines) plant,,rgb 224x224 eggplants,,,folder_is_crop,True,273,rgb 224x224 eggplants
+C,Turnip greens plant,,turnip greens,,,folder_is_crop,True,272,turnip greens
+C,BGR_224x224___Turnip greens plant,,bgr 224x224 turnip greens,,,folder_is_crop,True,272,bgr 224x224 turnip greens
+C,BGR_224x224___Turmeric plant,,bgr 224x224 turmeric,,,folder_is_crop,True,272,bgr 224x224 turmeric
+C,Brazil nuts plant,,brazil nuts,,,folder_is_crop,True,272,brazil nuts
+C,RGB_224x224___Hemp plant,,rgb 224x224 hemp,,,folder_is_crop,True,272,rgb 224x224 hemp
+C,RGB_224x224___Turnip greens plant,,rgb 224x224 turnip greens,,,folder_is_crop,True,272,rgb 224x224 turnip greens
+C,GRAY_224x224___Turmeric plant,,gray 224x224 turmeric,,,folder_is_crop,True,272,gray 224x224 turmeric
+C,GRAY_224x224___Turnip greens plant,,gray 224x224 turnip greens,,,folder_is_crop,True,272,gray 224x224 turnip greens
+C,GRAY_224x224___Hemp plant,,gray 224x224 hemp,,,folder_is_crop,True,272,gray 224x224 hemp
+C,BGR_224x224___Hemp plant,,bgr 224x224 hemp,,,folder_is_crop,True,272,bgr 224x224 hemp
+C,RGB_224x224___Turmeric plant,,rgb 224x224 turmeric,,,folder_is_crop,True,272,rgb 224x224 turmeric
+C,Cranberries plant,,cranberries,,,folder_is_crop,True,271,cranberries
+C,RGB_224x224___Cranberries plant,,rgb 224x224 cranberries,,,folder_is_crop,True,271,rgb 224x224 cranberries
+C,GRAY_224x224___Cranberries plant,,gray 224x224 cranberries,,,folder_is_crop,True,271,gray 224x224 cranberries
+C,BGR_224x224___Cranberries plant,,bgr 224x224 cranberries,,,folder_is_crop,True,271,bgr 224x224 cranberries
+C,BGR_224x224___Figs plant,,bgr 224x224 figs,,,folder_is_crop,True,270,bgr 224x224 figs
+C,Soybeans plant,,soybeans,,,folder_is_crop,True,270,soybean
+C,Figs plant,,figs,,,folder_is_crop,True,270,figs
+C,Barley plant,,barley,,,folder_is_crop,True,270,barley
+C,GRAY_224x224___Figs plant,,gray 224x224 figs,,,folder_is_crop,True,270,gray 224x224 figs
+C,RGB_224x224___Figs plant,,rgb 224x224 figs,,,folder_is_crop,True,270,rgb 224x224 figs
+C,RGB_224x224___Soybeans plant,,rgb 224x224 soybeans,,,folder_is_crop,True,269,rgb 224x224 soybeans
+C,"Mandarins, clementines, satsumas plant",,mandarins clementines satsumas,,,folder_is_crop,True,269,mandarins clementines satsumas
+C,GRAY_224x224___Soybeans plant,,gray 224x224 soybeans,,,folder_is_crop,True,269,gray 224x224 soybeans
+C,BGR_224x224___Soybeans plant,,bgr 224x224 soybeans,,,folder_is_crop,True,269,bgr 224x224 soybeans
+C,GRAY_224x224___Celery plant,,gray 224x224 celery,,,folder_is_crop,True,268,gray 224x224 celery
+C,GRAY_224x224___Longan plant,,gray 224x224 longan,,,folder_is_crop,True,268,gray 224x224 longan
+C,RGB_224x224___Celery plant,,rgb 224x224 celery,,,folder_is_crop,True,268,rgb 224x224 celery
+C,RGB_224x224___Longan plant,,rgb 224x224 longan,,,folder_is_crop,True,268,rgb 224x224 longan
+C,Celery plant,,celery,,,folder_is_crop,True,268,celery
+C,Flax fiber and tow plant,,flax fiber and tow,,,folder_is_crop,True,268,flax fiber and tow
+C,GRAY_224x224___Rice (Paddy) plant,,gray 224x224 rice,,,folder_is_crop,True,268,gray 224x224 rice
+C,Watermelons plant,,watermelons,,,folder_is_crop,True,268,watermelons
+C,Rice (Paddy) plant,,rice,,,folder_is_crop,True,268,rice
+C,BGR_224x224___Celery plant,,bgr 224x224 celery,,,folder_is_crop,True,268,bgr 224x224 celery
+C,Longan plant,,longan,,,folder_is_crop,True,268,longan
+C,BGR_224x224___Longan plant,,bgr 224x224 longan,,,folder_is_crop,True,268,bgr 224x224 longan
+C,BGR_224x224___Rice (Paddy) plant,,bgr 224x224 rice,,,folder_is_crop,True,268,bgr 224x224 rice
+C,RGB_224x224___Rice (Paddy) plant,,rgb 224x224 rice,,,folder_is_crop,True,268,rgb 224x224 rice
+C,Vanilla beans plant,,vanilla beans,,,folder_is_crop,True,267,vanilla beans
+C,RGB_224x224___Vanilla beans plant,,rgb 224x224 vanilla beans,,,folder_is_crop,True,267,rgb 224x224 vanilla beans
+C,BGR_224x224___Flax fiber and tow plant,,bgr 224x224 flax fiber and tow,,,folder_is_crop,True,267,bgr 224x224 flax fiber and tow
+C,GRAY_224x224___Flax fiber and tow plant,,gray 224x224 flax fiber and tow,,,folder_is_crop,True,267,gray 224x224 flax fiber and tow
+C,"BGR_224x224___Mandarins, clementines, satsumas plant",,bgr 224x224 mandarins clementines satsumas,,,folder_is_crop,True,267,bgr 224x224 mandarins clementines satsumas
+C,GRAY_224x224___Vanilla beans plant,,gray 224x224 vanilla beans,,,folder_is_crop,True,267,gray 224x224 vanilla beans
+C,RGB_224x224___Flax fiber and tow plant,,rgb 224x224 flax fiber and tow,,,folder_is_crop,True,267,rgb 224x224 flax fiber and tow
+C,"RGB_224x224___Mandarins, clementines, satsumas plant",,rgb 224x224 mandarins clementines satsumas,,,folder_is_crop,True,267,rgb 224x224 mandarins clementines satsumas
+C,Papayas plant,,papayas,,,folder_is_crop,True,267,papaya
+C,"GRAY_224x224___Mandarins, clementines, satsumas plant",,gray 224x224 mandarins clementines satsumas,,,folder_is_crop,True,267,gray 224x224 mandarins clementines satsumas
+C,BGR_224x224___Vanilla beans plant,,bgr 224x224 vanilla beans,,,folder_is_crop,True,267,bgr 224x224 vanilla beans
+C,Tomatoes plant,,tomatoes,,,folder_is_crop,True,267,tomato
+C,BGR_224x224___Oregano plant,,bgr 224x224 oregano,,,folder_is_crop,True,266,bgr 224x224 oregano
+C,Oregano plant,,oregano,,,folder_is_crop,True,266,oregano
+C,GRAY_224x224___Oregano plant,,gray 224x224 oregano,,,folder_is_crop,True,266,gray 224x224 oregano
+C,GRAY_224x224___Watermelons plant,,gray 224x224 watermelons,,,folder_is_crop,True,266,gray 224x224 watermelons
+C,BGR_224x224___Watermelons plant,,bgr 224x224 watermelons,,,folder_is_crop,True,266,bgr 224x224 watermelons
+C,RGB_224x224___Watermelons plant,,rgb 224x224 watermelons,,,folder_is_crop,True,266,rgb 224x224 watermelons
+C,RGB_224x224___Oregano plant,,rgb 224x224 oregano,,,folder_is_crop,True,266,rgb 224x224 oregano
+C,RGB_224x224___Tomatoes plant,,rgb 224x224 tomatoes,,,folder_is_crop,True,265,rgb 224x224 tomatoes
+C,GRAY_224x224___Tomatoes plant,,gray 224x224 tomatoes,,,folder_is_crop,True,265,gray 224x224 tomatoes
+C,RGB_224x224___Papayas plant,,rgb 224x224 papayas,,,folder_is_crop,True,265,rgb 224x224 papayas
+C,GRAY_224x224___Papayas plant,,gray 224x224 papayas,,,folder_is_crop,True,265,gray 224x224 papayas
+C,BGR_224x224___Tomatoes plant,,bgr 224x224 tomatoes,,,folder_is_crop,True,265,bgr 224x224 tomatoes
+C,BGR_224x224___Papayas plant,,bgr 224x224 papayas,,,folder_is_crop,True,265,bgr 224x224 papayas
+C,Habanero pepper plant,,habanero pepper,,,folder_is_crop,True,264,habanero pepper
+C,Apples plant,,apples,,,folder_is_crop,True,264,apple
+C,GRAY_224x224___Potatoes plant,,gray 224x224 potatoes,,,folder_is_crop,True,263,gray 224x224 potatoes
+C,BGR_224x224___Potatoes plant,,bgr 224x224 potatoes,,,folder_is_crop,True,263,bgr 224x224 potatoes
+C,RGB_224x224___Potatoes plant,,rgb 224x224 potatoes,,,folder_is_crop,True,263,rgb 224x224 potatoes
+C,Potatoes plant,,potatoes,,,folder_is_crop,True,263,potato
+C,RGB_224x224___Sugar beet plant,,rgb 224x224 sugar beet,,,folder_is_crop,True,262,rgb 224x224 sugar beet
+C,GRAY_224x224___Sage plant,,gray 224x224 sage,,,folder_is_crop,True,262,gray 224x224 sage
+C,GRAY_224x224___Habanero pepper plant,,gray 224x224 habanero pepper,,,folder_is_crop,True,262,gray 224x224 habanero pepper
+C,GRAY_224x224___Sugar beet plant,,gray 224x224 sugar beet,,,folder_is_crop,True,262,gray 224x224 sugar beet
+C,BGR_224x224___Sugar beet plant,,bgr 224x224 sugar beet,,,folder_is_crop,True,262,bgr 224x224 sugar beet
+C,Sage plant,,sage,,,folder_is_crop,True,262,sage
+C,Sugar beet plant,,sugar beet,,,folder_is_crop,True,262,sugar beet
+C,BGR_224x224___Habanero pepper plant,,bgr 224x224 habanero pepper,,,folder_is_crop,True,262,bgr 224x224 habanero pepper
+C,BGR_224x224___Sage plant,,bgr 224x224 sage,,,folder_is_crop,True,262,bgr 224x224 sage
+C,RGB_224x224___Sage plant,,rgb 224x224 sage,,,folder_is_crop,True,262,rgb 224x224 sage
+C,RGB_224x224___Habanero pepper plant,,rgb 224x224 habanero pepper,,,folder_is_crop,True,262,rgb 224x224 habanero pepper
+C,Cotton lint plant,,cotton lint,,,folder_is_crop,True,262,cotton lint
+C,BGR_224x224___Grapes plant,,bgr 224x224 grapes,,,folder_is_crop,True,261,bgr 224x224 grapes
+C,Grapes plant,,grape,,,folder_is_crop,True,261,grape
+C,RGB_224x224___Grapes plant,,rgb 224x224 grapes,,,folder_is_crop,True,261,rgb 224x224 grapes
+C,GRAY_224x224___Grapes plant,,gray 224x224 grapes,,,folder_is_crop,True,261,gray 224x224 grapes
+C,BGR_224x224___Quinoa plant,,bgr 224x224 quinoa,,,folder_is_crop,True,260,bgr 224x224 quinoa
+C,Triticale plant,,triticale,,,folder_is_crop,True,260,triticale
+C,Quinoa plant,,quinoa,,,folder_is_crop,True,260,quinoa
+C,RGB_224x224___Quinoa plant,,rgb 224x224 quinoa,,,folder_is_crop,True,260,rgb 224x224 quinoa
+C,GRAY_224x224___Quinoa plant,,gray 224x224 quinoa,,,folder_is_crop,True,260,gray 224x224 quinoa
+C,BGR_224x224___Cotton lint plant,,bgr 224x224 cotton lint,,,folder_is_crop,True,259,bgr 224x224 cotton lint
+C,GRAY_224x224___Cotton lint plant,,gray 224x224 cotton lint,,,folder_is_crop,True,259,gray 224x224 cotton lint
+C,RGB_224x224___Cotton lint plant,,rgb 224x224 cotton lint,,,folder_is_crop,True,259,rgb 224x224 cotton lint
+C,"Mangoes, mangosteens, guavas plant",,mangoes mangosteens guavas,,,folder_is_crop,True,259,mangoes mangosteens guavas
+C,Rambutan plant,,rambutan,,,folder_is_crop,True,259,rambutan
+C,"BGR_224x224___Mangoes, mangosteens, guavas plant",,bgr 224x224 mangoes mangosteens guavas,,,folder_is_crop,True,258,bgr 224x224 mangoes mangosteens guavas
+C,"RGB_224x224___Mangoes, mangosteens, guavas plant",,rgb 224x224 mangoes mangosteens guavas,,,folder_is_crop,True,258,rgb 224x224 mangoes mangosteens guavas
+C,"GRAY_224x224___Mangoes, mangosteens, guavas plant",,gray 224x224 mangoes mangosteens guavas,,,folder_is_crop,True,258,gray 224x224 mangoes mangosteens guavas
+C,RGB_224x224___Triticale plant,,rgb 224x224 triticale,,,folder_is_crop,True,258,rgb 224x224 triticale
+C,GRAY_224x224___Triticale plant,,gray 224x224 triticale,,,folder_is_crop,True,258,gray 224x224 triticale
+C,BGR_224x224___Triticale plant,,bgr 224x224 triticale,,,folder_is_crop,True,258,bgr 224x224 triticale
+C,Oil palm fruit plant,,oil palm fruit,,,folder_is_crop,True,257,oil palm fruit
+C,Cherimoya plant,,cherimoya,,,folder_is_crop,True,257,cherimoya
+C,Collards plant,,collards,,,folder_is_crop,True,257,collards
+C,Cloves plant,,cloves,,,folder_is_crop,True,256,clove
+C,BGR_224x224___Oil palm fruit plant,,bgr 224x224 oil palm fruit,,,folder_is_crop,True,256,bgr 224x224 oil palm fruit
+C,Millet plant,,millet,,,folder_is_crop,True,256,millet
+C,BGR_224x224___Collards plant,,bgr 224x224 collards,,,folder_is_crop,True,256,bgr 224x224 collards
+C,BGR_224x224___Cherimoya plant,,bgr 224x224 cherimoya,,,folder_is_crop,True,256,bgr 224x224 cherimoya
+C,BGR_224x224___Rambutan plant,,bgr 224x224 rambutan,,,folder_is_crop,True,256,bgr 224x224 rambutan
+C,GRAY_224x224___Rambutan plant,,gray 224x224 rambutan,,,folder_is_crop,True,256,gray 224x224 rambutan
+C,RGB_224x224___Oil palm fruit plant,,rgb 224x224 oil palm fruit,,,folder_is_crop,True,256,rgb 224x224 oil palm fruit
+C,RGB_224x224___Collards plant,,rgb 224x224 collards,,,folder_is_crop,True,256,rgb 224x224 collards
+C,RGB_224x224___Cherimoya plant,,rgb 224x224 cherimoya,,,folder_is_crop,True,256,rgb 224x224 cherimoya
+C,GRAY_224x224___Collards plant,,gray 224x224 collards,,,folder_is_crop,True,256,gray 224x224 collards
+C,GRAY_224x224___Cherimoya plant,,gray 224x224 cherimoya,,,folder_is_crop,True,256,gray 224x224 cherimoya
+C,RGB_224x224___Rambutan plant,,rgb 224x224 rambutan,,,folder_is_crop,True,256,rgb 224x224 rambutan
+C,GRAY_224x224___Oil palm fruit plant,,gray 224x224 oil palm fruit,,,folder_is_crop,True,256,gray 224x224 oil palm fruit
+C,Radishes and similar roots plant,,radishes and similar roots,,,folder_is_crop,True,255,radishes and similar roots
+C,RGB_224x224___Millet plant,,rgb 224x224 millet,,,folder_is_crop,True,255,rgb 224x224 millet
+C,GRAY_224x224___Millet plant,,gray 224x224 millet,,,folder_is_crop,True,255,gray 224x224 millet
+C,BGR_224x224___Millet plant,,bgr 224x224 millet,,,folder_is_crop,True,255,bgr 224x224 millet
+C,Leeks plant,,leeks,,,folder_is_crop,True,255,leeks
+C,BGR_224x224___Leeks plant,,bgr 224x224 leeks,,,folder_is_crop,True,254,bgr 224x224 leeks
+C,RGB_224x224___Leeks plant,,rgb 224x224 leeks,,,folder_is_crop,True,254,rgb 224x224 leeks
+C,GRAY_224x224___Leeks plant,,gray 224x224 leeks,,,folder_is_crop,True,254,gray 224x224 leeks
+C,RGB_224x224___Radishes and similar roots plant,,rgb 224x224 radishes and similar roots,,,folder_is_crop,True,253,rgb 224x224 radishes and similar roots
+C,RGB_224x224___Raspberries plant,,rgb 224x224 raspberries,,,folder_is_crop,True,253,rgb 224x224 raspberries
+C,GRAY_224x224___Radishes and similar roots plant,,gray 224x224 radishes and similar roots,,,folder_is_crop,True,253,gray 224x224 radishes and similar roots
+C,GRAY_224x224___Raspberries plant,,gray 224x224 raspberries,,,folder_is_crop,True,253,gray 224x224 raspberries
+C,BGR_224x224___Radishes and similar roots plant,,bgr 224x224 radishes and similar roots,,,folder_is_crop,True,253,bgr 224x224 radishes and similar roots
+C,BGR_224x224___Raspberries plant,,bgr 224x224 raspberries,,,folder_is_crop,True,253,bgr 224x224 raspberries
+C,Raspberries plant,,raspberries,,,folder_is_crop,True,253,raspberries
+C,RGB_224x224___Jute plant,,rgb 224x224 jute,,,folder_is_crop,True,252,rgb 224x224 jute
+C,BGR_224x224___Jute plant,,bgr 224x224 jute,,,folder_is_crop,True,252,bgr 224x224 jute
+C,GRAY_224x224___Jute plant,,gray 224x224 jute,,,folder_is_crop,True,252,gray 224x224 jute
+C,Jute plant,,jute,,,folder_is_crop,True,252,jute
+C,RGB_224x224___Rosemary plant,,rgb 224x224 rosemary,,,folder_is_crop,True,251,rgb 224x224 rosemary
+C,Rosemary plant,,rosemary,,,folder_is_crop,True,251,rosemary
+C,Teff plant,,teff,,,folder_is_crop,True,251,teff
+C,BGR_224x224___Rosemary plant,,bgr 224x224 rosemary,,,folder_is_crop,True,251,bgr 224x224 rosemary
+C,GRAY_224x224___Rosemary plant,,gray 224x224 rosemary,,,folder_is_crop,True,251,gray 224x224 rosemary
+C,BGR_224x224___Teff plant,,bgr 224x224 teff,,,folder_is_crop,True,250,bgr 224x224 teff
+C,GRAY_224x224___Teff plant,,gray 224x224 teff,,,folder_is_crop,True,250,gray 224x224 teff
+C,RGB_224x224___Teff plant,,rgb 224x224 teff,,,folder_is_crop,True,250,rgb 224x224 teff
+C,Sorghum plant,,sorghum,,,folder_is_crop,True,250,sorghum
+C,Taro (cocoyam) plant,,taro,,,folder_is_crop,True,250,taro
+C,Lychee plant,,lychee,,,folder_is_crop,True,249,lychee
+C,RGB_224x224___Sorghum plant,,rgb 224x224 sorghum,,,folder_is_crop,True,249,rgb 224x224 sorghum
+C,Black pepper plant,,black pepper,,,folder_is_crop,True,249,black pepper
+C,RGB_224x224___Lychee plant,,rgb 224x224 lychee,,,folder_is_crop,True,249,rgb 224x224 lychee
+C,GRAY_224x224___Lychee plant,,gray 224x224 lychee,,,folder_is_crop,True,249,gray 224x224 lychee
+C,GRAY_224x224___Sorghum plant,,gray 224x224 sorghum,,,folder_is_crop,True,249,gray 224x224 sorghum
+C,BGR_224x224___Sorghum plant,,bgr 224x224 sorghum,,,folder_is_crop,True,249,bgr 224x224 sorghum
+C,BGR_224x224___Lychee plant,,bgr 224x224 lychee,,,folder_is_crop,True,249,bgr 224x224 lychee
+C,GRAY_224x224___Taro (cocoyam) plant,,gray 224x224 taro,,,folder_is_crop,True,248,gray 224x224 taro
+C,RGB_224x224___Taro (cocoyam) plant,,rgb 224x224 taro,,,folder_is_crop,True,248,rgb 224x224 taro
+C,BGR_224x224___Taro (cocoyam) plant,,bgr 224x224 taro,,,folder_is_crop,True,248,bgr 224x224 taro
+C,Pistachios plant,,pistachios,,,folder_is_crop,True,241,pistachios
+C,RGB_224x224___Pistachios plant,,rgb 224x224 pistachios,,,folder_is_crop,True,241,rgb 224x224 pistachios
+C,BGR_224x224___Pistachios plant,,bgr 224x224 pistachios,,,folder_is_crop,True,241,bgr 224x224 pistachios
+C,GRAY_224x224___Pistachios plant,,gray 224x224 pistachios,,,folder_is_crop,True,241,gray 224x224 pistachios
+C,GRAY_224x224___Sweet potatoes plant,,gray 224x224 sweet potatoes,,,folder_is_crop,True,239,gray 224x224 sweet potatoes
+C,BGR_224x224___Sweet potatoes plant,,bgr 224x224 sweet potatoes,,,folder_is_crop,True,239,bgr 224x224 sweet potatoes
+C,Sweet potatoes plant,,sweet potatoes,,,folder_is_crop,True,239,sweet potatoes
+C,RGB_224x224___Sweet potatoes plant,,rgb 224x224 sweet potatoes,,,folder_is_crop,True,239,rgb 224x224 sweet potatoes
+C,Endive plant,,endive,,,folder_is_crop,True,235,endive
+C,RGB_224x224___Endive plant,,rgb 224x224 endive,,,folder_is_crop,True,234,rgb 224x224 endive
+C,BGR_224x224___Endive plant,,bgr 224x224 endive,,,folder_is_crop,True,234,bgr 224x224 endive
+C,GRAY_224x224___Endive plant,,gray 224x224 endive,,,folder_is_crop,True,234,gray 224x224 endive
+C,Cabbages and other brassicas plant,,cabbages and other brassicas,,,folder_is_crop,True,230,cabbages and other brassicas
+C,Guarana plant,,guarana,,,folder_is_crop,True,223,guarana
+C,Mung bean plant,,mung bean,,,folder_is_crop,True,222,mung bean
+C,BGR_224x224___Mung bean plant,,bgr 224x224 mung bean,,,folder_is_crop,True,220,bgr 224x224 mung bean
+C,GRAY_224x224___Hen eggs (shell weight) plant,,gray 224x224 hen eggs,,,folder_is_crop,True,220,gray 224x224 hen eggs
+C,BGR_224x224___Groundnuts (Peanuts) plant,,bgr 224x224 groundnuts,,,folder_is_crop,True,220,bgr 224x224 groundnuts
+C,BGR_224x224___Hen eggs (shell weight) plant,,bgr 224x224 hen eggs,,,folder_is_crop,True,220,bgr 224x224 hen eggs
+C,GRAY_224x224___Mung bean plant,,gray 224x224 mung bean,,,folder_is_crop,True,220,gray 224x224 mung bean
+C,Groundnuts (Peanuts) plant,,groundnuts,,,folder_is_crop,True,220,groundnuts
+C,Navy bean plant,,navy bean,,,folder_is_crop,True,220,navy bean
+C,RGB_224x224___Hen eggs (shell weight) plant,,rgb 224x224 hen eggs,,,folder_is_crop,True,220,rgb 224x224 hen eggs
+C,RGB_224x224___Mung bean plant,,rgb 224x224 mung bean,,,folder_is_crop,True,220,rgb 224x224 mung bean
+C,GRAY_224x224___Groundnuts (Peanuts) plant,,gray 224x224 groundnuts,,,folder_is_crop,True,220,gray 224x224 groundnuts
+C,Hen eggs (shell weight) plant,,hen eggs,,,folder_is_crop,True,220,hen eggs
+C,RGB_224x224___Groundnuts (Peanuts) plant,,rgb 224x224 groundnuts,,,folder_is_crop,True,220,rgb 224x224 groundnuts
+C,RGB_224x224___Navy bean plant,,rgb 224x224 navy bean,,,folder_is_crop,True,219,rgb 224x224 navy bean
+C,BGR_224x224___Navy bean plant,,bgr 224x224 navy bean,,,folder_is_crop,True,219,bgr 224x224 navy bean
+C,GRAY_224x224___Navy bean plant,,gray 224x224 navy bean,,,folder_is_crop,True,219,gray 224x224 navy bean
+C,Durian plant,,durian,,,folder_is_crop,True,218,durian
+C,RGB_224x224___Guarana plant,,rgb 224x224 guarana,,,folder_is_crop,True,215,rgb 224x224 guarana
+C,BGR_224x224___Guarana plant,,bgr 224x224 guarana,,,folder_is_crop,True,215,bgr 224x224 guarana
+C,GRAY_224x224___Guarana plant,,gray 224x224 guarana,,,folder_is_crop,True,215,gray 224x224 guarana
+C,BGR_224x224___Durian plant,,bgr 224x224 durian,,,folder_is_crop,True,214,bgr 224x224 durian
+C,RGB_224x224___Durian plant,,rgb 224x224 durian,,,folder_is_crop,True,214,rgb 224x224 durian
+C,GRAY_224x224___Durian plant,,gray 224x224 durian,,,folder_is_crop,True,214,gray 224x224 durian
+C,GRAY_224x224___Okra plant,,gray 224x224 okra,,,folder_is_crop,True,209,gray 224x224 okra
+C,BGR_224x224___Okra plant,,bgr 224x224 okra,,,folder_is_crop,True,209,bgr 224x224 okra
+C,Okra plant,,okra,,,folder_is_crop,True,209,okra
+C,RGB_224x224___Okra plant,,rgb 224x224 okra,,,folder_is_crop,True,209,rgb 224x224 okra
+C,Lima bean plant,,lima bean,,,folder_is_crop,True,204,lima bean
+C,RGB_224x224___Lima bean plant,,rgb 224x224 lima bean,,,folder_is_crop,True,203,rgb 224x224 lima bean
+C,GRAY_224x224___Lima bean plant,,gray 224x224 lima bean,,,folder_is_crop,True,203,gray 224x224 lima bean
+C,BGR_224x224___Lima bean plant,,bgr 224x224 lima bean,,,folder_is_crop,True,203,bgr 224x224 lima bean
+C,BGR_224x224___Pinto bean plant,,bgr 224x224 pinto bean,,,folder_is_crop,True,202,bgr 224x224 pinto bean
+C,RGB_224x224___Pinto bean plant,,rgb 224x224 pinto bean,,,folder_is_crop,True,202,rgb 224x224 pinto bean
+C,Pinto bean plant,,pinto bean,,,folder_is_crop,True,202,pinto bean
+C,GRAY_224x224___Pinto bean plant,,gray 224x224 pinto bean,,,folder_is_crop,True,202,gray 224x224 pinto bean
+C,Fonio plant,,fonio,,,folder_is_crop,True,197,fonio
+C,GRAY_224x224___Fonio plant,,gray 224x224 fonio,,,folder_is_crop,True,191,gray 224x224 fonio
+C,RGB_224x224___Fonio plant,,rgb 224x224 fonio,,,folder_is_crop,True,191,rgb 224x224 fonio
+C,BGR_224x224___Fonio plant,,bgr 224x224 fonio,,,folder_is_crop,True,191,bgr 224x224 fonio
+C,GRAY_224x224___Cassava plant,,gray 224x224 cassava,,,folder_is_crop,True,173,gray 224x224 cassava
+C,BGR_224x224___Cassava plant,,bgr 224x224 cassava,,,folder_is_crop,True,173,bgr 224x224 cassava
+C,RGB_224x224___Cassava plant,,rgb 224x224 cassava,,,folder_is_crop,True,173,rgb 224x224 cassava
+C,RGB_224x224___Camucamu plant,,rgb 224x224 camucamu,,,folder_is_crop,True,45,rgb 224x224 camucamu
+C,Camucamu plant,,camucamu,,,folder_is_crop,True,45,camucamu
+C,GRAY_224x224___Camucamu plant,,gray 224x224 camucamu,,,folder_is_crop,True,45,gray 224x224 camucamu
+C,BGR_224x224___Camucamu plant,,bgr 224x224 camucamu,,,folder_is_crop,True,45,bgr 224x224 camucamu
