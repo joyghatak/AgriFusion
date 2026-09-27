@@ -12,6 +12,7 @@ from typing import Dict, Any, List, Tuple
 import numpy as np
 import torch
 from PIL import Image, ImageOps
+import matplotlib
 import matplotlib.cm as cm
 import streamlit as st
 
@@ -121,8 +122,14 @@ def create_cam_overlay(
         if norm_cam.max() > 0:
             norm_cam = norm_cam / norm_cam.max()
 
-    # Get colormap
-    cmap = cm.get_cmap(colormap_name)
+    # Get colormap (compatible with matplotlib >=3.7 and older)
+    try:
+        cmap = matplotlib.colormaps[colormap_name]
+    except Exception:
+        try:
+            cmap = cm.get_cmap(colormap_name)
+        except Exception:
+            cmap = matplotlib.colormaps["jet"]
     colored_cam = cmap(norm_cam)[:, :, :3]  # drop alpha channel -> float [0, 1]
     colored_cam = (colored_cam * 255.0).astype(np.uint8)
 
